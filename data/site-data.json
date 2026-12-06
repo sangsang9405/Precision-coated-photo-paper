@@ -1,0 +1,975 @@
+{
+  "meta": {
+    "synced_at": "2026-12-06T10:05:04.437Z",
+    "source": "feishu-templates-csv",
+    "total_skus": 38,
+    "total_categories": 5,
+    "total_faqs": 5
+  },
+  "config": {
+    "site_url": {
+      "en": "https://YOUR-DOMAIN.com",
+      "zh": "https://YOUR-DOMAIN.com"
+    },
+    "inquiry_email": {
+      "en": "[To be updated: Export Email]",
+      "zh": "[待填入贵司外贸邮箱]"
+    },
+    "whatsapp_number": {
+      "en": "",
+      "zh": ""
+    },
+    "whatsapp_display": {
+      "en": "[To be updated: WhatsApp / Tel]",
+      "zh": "[待填入贵司外贸号码]"
+    },
+    "ga4_id": {
+      "en": "",
+      "zh": ""
+    },
+    "gads_id": {
+      "en": "",
+      "zh": ""
+    },
+    "brand_main": {
+      "en": "QISHENG NEW MATERIAL",
+      "zh": "海宁骐盛新材料有限公司"
+    },
+    "brand_sub": {
+      "en": "Haining Qisheng New Material Co.",
+      "zh": "Ltd."
+    },
+    "hero_tag": {
+      "en": "HAINING QISHENG NEW MATERIAL · ZHEJIANG",
+      "zh": "CHINA"
+    },
+    "hero_title": {
+      "en": "Precision Coated Printing Media.",
+      "zh": "专业平张涂布打印用纸"
+    },
+    "hero_sub": {
+      "en": "A4 & A3 Cut-Sheet Manufacturing · 38 Standard Grades · 80–300 g/m²",
+      "zh": "A4 / A3 全系 38 款源头制造 · 80–300 g/m² · 支持 OEM 彩页与背字"
+    },
+    "hero_btn1": {
+      "en": "Request Samples",
+      "zh": "申请测试样张"
+    },
+    "hero_btn2": {
+      "en": "38 Grades",
+      "zh": "38 款规格表"
+    },
+    "ledger1_k": {
+      "en": "STANDARD SHEET SIZES",
+      "zh": "常规平张规格"
+    },
+    "ledger1_v": {
+      "en": "A4 & A3 (All 38 Grades)",
+      "zh": "全系 38 款均支持 A4 / A3"
+    },
+    "ledger2_k": {
+      "en": "GRAMMAGE RANGE",
+      "zh": "覆盖克重范围"
+    },
+    "ledger2_v": {
+      "en": "80 g/m² – 300 g/m²",
+      "zh": "80 g/m² – 300 g/m²"
+    },
+    "ledger3_k": {
+      "en": "OEM CUSTOMIZATION",
+      "zh": "OEM 定制能力"
+    },
+    "ledger3_v": {
+      "en": "Color Insert · A4×20 Back-Logo",
+      "zh": "支持定制彩页 · A4×20 背字定制"
+    },
+    "ledger4_k": {
+      "en": "FACTORY & PORTS",
+      "zh": "工厂位置与港口"
+    },
+    "ledger4_v": {
+      "en": "Haining",
+      "zh": "Zhejiang · Shanghai / Ningbo"
+    },
+    "portfolio_h": {
+      "en": "Five Core Sheet Lines",
+      "zh": "五大核心平张产品线"
+    },
+    "portfolio_d": {
+      "en": "38 active wholesale A4 & A3 cut-sheet grades engineered for global paper wholesalers",
+      "zh": "stationery distributors"
+    },
+    "oem_card_t": {
+      "en": "OEM Packing & Carton Wholesale",
+      "zh": "OEM 贴牌与整箱批发"
+    },
+    "oem_card_s": {
+      "en": "Color insert sheets",
+      "zh": "A4×20 back-logo printing & export cartons"
+    },
+    "catalog_h": {
+      "en": "All 38 Standard Grades",
+      "zh": "全系 38 款真实规格表"
+    },
+    "catalog_d": {
+      "en": "Exact sheets per pack",
+      "zh": "packs per export carton"
+    },
+    "catalog_note": {
+      "en": "Notes: All 38 grades are available in A4 and A3 sizes. OEM custom color insert sheets and A4×20 back-logo printing are available upon request.",
+      "zh": "说明：以上全部 38 款产品均提供 A4 与 A3 规格；支持 OEM 定制彩页插卡，A4×20 高光相纸支持背面印字（背字）。"
+    },
+    "oem_h": {
+      "en": "Export Packing & OEM Options",
+      "zh": "标准箱规与 OEM 定制能力"
+    },
+    "oem_d": {
+      "en": "Flexible neutral cartons or turnkey private-label packaging engineered for wholesale distributors and retail channels.",
+      "zh": "支持中性外箱出货或一站式品牌贴牌定制，满足海外批发商与零售渠道需求。"
+    },
+    "oem_1_t": {
+      "en": "Unified A4 & A3 Sheet Sizing",
+      "zh": "全系统一 A4 / A3 平张规格"
+    },
+    "oem_1_d": {
+      "en": "Every SKU across all 5 categories is supplied in standard A4 and A3 cut sheets.",
+      "zh": "五大品类 38 款产品全部支持 A4 与 A3 标准平张裁切。"
+    },
+    "oem_2_t": {
+      "en": "Standardized Pack & Carton Counts",
+      "zh": "清晰的包规与装箱数标准"
+    },
+    "oem_2_d": {
+      "en": "20",
+      "zh": "50"
+    },
+    "oem_3_t": {
+      "en": "Custom Color Insert Sheet (OEM)",
+      "zh": "OEM 定制彩页插卡"
+    },
+    "oem_3_d": {
+      "en": "Add your branded full-color cover insert inside transparent or foil sheet pouches.",
+      "zh": "支持在透明袋或铝箔防潮袋内加入客户专属全彩品牌封页。"
+    },
+    "oem_4_t": {
+      "en": "Custom Back-Logo Printing (A4×20)",
+      "zh": "A4×20 高光相纸背字定制"
+    },
+    "oem_4_d": {
+      "en": "Private-label back watermark printing supported on A4 20-sheet glossy photo packs.",
+      "zh": "支持在 A4 20 张装高光相纸背面印制客户品牌水印（背字）。"
+    },
+    "oem_5_t": {
+      "en": "Multi-SKU Mixed Container Supply",
+      "zh": "多品类混箱拼柜供货"
+    },
+    "oem_5_d": {
+      "en": "Combine glossy",
+      "zh": "matte"
+    },
+    "factory_h": {
+      "en": "Haining Direct Manufacturing",
+      "zh": "浙江海宁源头直供"
+    },
+    "factory_d": {
+      "en": "Located in Haining",
+      "zh": "Zhejiang Province—close to both Shanghai and Ningbo seaports for fast"
+    },
+    "fac_g1_t": {
+      "en": "01 · Precision Coating Line",
+      "zh": "01 · 精密涂布产线"
+    },
+    "fac_g1_d": {
+      "en": "Controlled basis weight",
+      "zh": "uniform high-gloss / matte coating"
+    },
+    "fac_g2_t": {
+      "en": "02 · A4 / A3 Automated Sheeting",
+      "zh": "02 · A4 / A3 自动精密裁切"
+    },
+    "fac_g2_d": {
+      "en": "Clean burr-free cut edges",
+      "zh": "accurate sheet counts (20 / 50 / 100 / 500)"
+    },
+    "fac_g3_t": {
+      "en": "03 · Lab QC & Print Testing",
+      "zh": "03 · 实验室品控与实印测试"
+    },
+    "fac_g3_d": {
+      "en": "Batch verification for sheet thickness",
+      "zh": "gloss/matte whiteness"
+    },
+    "fac_g4_t": {
+      "en": "04 · Export Cartons & Port Dispatch",
+      "zh": "04 · 出口外箱与港口出运"
+    },
+    "fac_g4_d": {
+      "en": "Moisture-protected inner packs",
+      "zh": "reinforced master cartons"
+    },
+    "fact_1_k": {
+      "en": "Company Full Name",
+      "zh": "公司全称"
+    },
+    "fact_1_v": {
+      "en": "Haining Qisheng New Material Co.",
+      "zh": "Ltd. (海宁骐盛新材料有限公司)"
+    },
+    "fact_2_k": {
+      "en": "Active Cut-Sheet Lineup",
+      "zh": "在产平张目录"
+    },
+    "fact_2_v": {
+      "en": "38 Standard SKUs (80–300 g/m² · A4 & A3)",
+      "zh": "38 款标准批发型号（80–300 g/m² · A4 / A3）"
+    },
+    "fact_3_k": {
+      "en": "OEM Options",
+      "zh": "OEM 定制项"
+    },
+    "fact_3_v": {
+      "en": "Custom Color Insert Sheet · A4×20 Back-Logo Printing · Custom Shipping Marks",
+      "zh": "定制彩页插卡 · A4×20 背字印制 · 客户外箱唛头定制"
+    },
+    "fact_4_k": {
+      "en": "MOQ",
+      "zh": "FCL Load & Lead Time"
+    },
+    "fact_4_v": {
+      "en": "Confirm exact MOQ",
+      "zh": "20GP / 40HQ carton loading & lead time with our export team"
+    },
+    "faq_h": {
+      "en": "Procurement FAQ",
+      "zh": "外贸采购常见问题"
+    },
+    "faq_d": {
+      "en": "Direct answers on A4/A3 sizing",
+      "zh": "OEM color insert and back-logo options"
+    },
+    "contact_h": {
+      "en": "Samples & Quotation",
+      "zh": "免费索样与报价"
+    },
+    "contact_d": {
+      "en": "Request A4/A3 evaluation samples and direct FOB Shanghai / Ningbo wholesale pricing from Haining Qisheng New Material Co.",
+      "zh": "Ltd."
+    },
+    "company_loc": {
+      "en": "Haining",
+      "zh": "Zhejiang Province"
+    },
+    "company_ports": {
+      "en": "Shanghai / Ningbo (FOB / CIF)",
+      "zh": "上海港 / 宁波港 (FOB / CIF)"
+    },
+    "contact_note": {
+      "en": "Direct B2B wholesale",
+      "zh": "OEM packaging"
+    },
+    "og_title": {
+      "en": "Haining Qisheng — A4 & A3 Photo Paper & Coated Media",
+      "zh": "海宁骐盛新材料 — A4/A3 相纸与涂布打印纸源头工厂"
+    },
+    "og_desc": {
+      "en": "38 wholesale A4/A3 cut-sheet grades (80–300g): glossy photo paper",
+      "zh": "matte cardstock"
+    }
+  },
+  "categories": [
+    {
+      "sort": 1,
+      "slug": "glossy-photo-paper",
+      "tab_key": "glossy",
+      "name_en": "Glossy Photo Paper (Single & Double)",
+      "name_zh": "高光相纸（单面 / 双面全系列）",
+      "tab_en": "Glossy Photo",
+      "tab_zh": "高光相纸",
+      "gsm_range": "120–300 g/m²",
+      "summary_en": "160–300g single-sided · 120–300g double-sided photo & album sheets",
+      "summary_zh": "单面 160–300g · 双面 120–300g（含相册厚卡级）",
+      "image": "/images/cat-glossy.jpg",
+      "seo_title": "Wholesale Glossy Photo Paper A4 & A3 (Single & Double-Sided 120–300g) | Haining Qisheng",
+      "seo_desc": "Direct Chinese factory supplying 14 wholesale single and double-sided glossy inkjet photo paper grades (120–300 g/m²) in A4 & A3 cut sheets with OEM color inserts and A4×20 back-logo printing.",
+      "seo_keywords": "glossy photo paper A4 wholesale, double sided glossy photo paper supplier, 230g 250g 300g glossy photo paper bulk, photo paper A4 20 sheets back logo OEM, Haining Qisheng",
+      "sku_count": 14
+    },
+    {
+      "sort": 2,
+      "slug": "matte-inkjet-paper",
+      "tab_key": "matte_inkjet",
+      "name_en": "Matte & Light Glossy Inkjet Paper",
+      "name_zh": "彩喷 / 亮彩打印纸",
+      "tab_en": "Matte / Light Glossy",
+      "tab_zh": "彩喷/亮彩",
+      "gsm_range": "110–140 g/m²",
+      "summary_en": "110/130g matte · 115/135g glossy · 120/140g double-sided matte",
+      "summary_zh": "110/130g 彩喷 · 115/135g 亮面 · 120/140g 双面彩喷",
+      "image": "/images/cat-matte.jpg",
+      "seo_title": "Wholesale Matte & Light Glossy Inkjet Paper A4 & A3 (110–140g) | Haining Qisheng",
+      "seo_desc": "Wholesale A4 and A3 matte coated inkjet paper (110/130g)",
+      "seo_keywords": "light glossy inkjet paper (115/135g)",
+      "sku_count": 6
+    },
+    {
+      "sort": 3,
+      "slug": "inkjet-cardstock",
+      "tab_key": "cardstock",
+      "name_en": "Heavyweight Matte Inkjet Cardstock",
+      "name_zh": "加厚彩喷卡纸",
+      "tab_en": "Inkjet Cardstock",
+      "tab_zh": "彩喷卡纸",
+      "gsm_range": "200–300 g/m²",
+      "summary_en": "Rigid matte card for covers",
+      "summary_zh": "menus",
+      "image": "certificates & invitations",
+      "seo_title": "200–300g 高挺度哑光卡纸，适合封面、菜单与证书",
+      "seo_desc": "/images/cat-cardstock.jpg",
+      "seo_keywords": "Wholesale Heavyweight Matte Inkjet Cardstock A4 & A3 (200–300g) | Haining Qisheng",
+      "sku_count": 5
+    },
+    {
+      "sort": 4,
+      "slug": "c2s-matte-art-paper",
+      "tab_key": "matte_art",
+      "name_en": "C2S Matte Coated Art Paper (Couche)",
+      "name_zh": "双面哑光铜版纸 (C2S)",
+      "tab_en": "C2S Matte Art",
+      "tab_zh": "哑光铜版纸",
+      "gsm_range": "120–300 g/m²",
+      "summary_en": "Double-sided matte art paper & board in A4 / A3 wholesale packs",
+      "summary_zh": "120–300g 双面哑光铜版纸/卡，A4/A3 袋装出口箱规",
+      "image": "/images/cat-art.jpg",
+      "seo_title": "Wholesale C2S Matte Coated Art Paper (Couche) A4 & A3 (120–300g) | Haining Qisheng",
+      "seo_desc": "Direct wholesale exporter of 8 C2S double-sided matte coated art paper and art board grades (120–300 g/m²) in A4 & A3 cut-sheet packs. FOB Shanghai / Ningbo.",
+      "seo_keywords": "C2S matte coated art paper A4 A3, matte couche paper china wholesale, double sided matte art paper 120g 160g 200g 300g, C2S matte art board bulk",
+      "sku_count": 8
+    },
+    {
+      "sort": 5,
+      "slug": "adhesive-pearl-paper",
+      "tab_key": "specialty",
+      "name_en": "Self-Adhesive",
+      "name_zh": "Pearl & Multi-Purpose",
+      "tab_en": "背胶相纸、金银珠光与多用纸",
+      "tab_zh": "Adhesive & Pearl",
+      "gsm_range": "背胶及其它",
+      "summary_en": "80–250 g/m²",
+      "summary_zh": "130/135g adhesive stickers · 250g gold/silver pearl · 80g multi-use",
+      "image": "130/135g 背胶贴纸 · 250g 金银珠光纸 · 80g 多用纸",
+      "seo_title": "/images/cat-adhesive-pearl.jpg",
+      "seo_desc": "Wholesale Self-Adhesive Photo Sticker Paper & 250g Gold/Silver Pearl Paper | Haining Qisheng",
+      "seo_keywords": "Wholesale A4 & A3 130g matte sticker paper",
+      "sku_count": 5
+    }
+  ],
+  "products": [
+    {
+      "sort": 1,
+      "category_slug": "glossy-photo-paper",
+      "sku_code": "QS-GP160",
+      "name_en": "160g Glossy Inkjet Photo Paper",
+      "name_zh": "160克高光相纸",
+      "gsm": "160 g/m²",
+      "sizes": "A4 / A3",
+      "sheets_per_pack": "20 / 50 / 100",
+      "packs_per_carton": "60 / 30 / 20",
+      "moq_en": "Inquiry for MOQ",
+      "moq_zh": "询盘确认",
+      "features_en": "Single-Sided · Back-Logo (A4×20)",
+      "features_zh": "单面高光 · A4×20 支持背字"
+    },
+    {
+      "sort": 2,
+      "category_slug": "glossy-photo-paper",
+      "sku_code": "QS-GP180",
+      "name_en": "180g Glossy Inkjet Photo Paper",
+      "name_zh": "180克高光相纸",
+      "gsm": "180 g/m²",
+      "sizes": "A4 / A3",
+      "sheets_per_pack": "20 / 50",
+      "packs_per_carton": "60 / 30",
+      "moq_en": "Inquiry for MOQ",
+      "moq_zh": "询盘确认",
+      "features_en": "Single-Sided · Back-Logo (A4×20)",
+      "features_zh": "单面高光 · A4×20 支持背字"
+    },
+    {
+      "sort": 3,
+      "category_slug": "glossy-photo-paper",
+      "sku_code": "QS-GP200",
+      "name_en": "200g Glossy Inkjet Photo Paper",
+      "name_zh": "200克高光相纸",
+      "gsm": "200 g/m²",
+      "sizes": "A4 / A3",
+      "sheets_per_pack": "20 / 50",
+      "packs_per_carton": "60 / 30",
+      "moq_en": "Inquiry for MOQ",
+      "moq_zh": "询盘确认",
+      "features_en": "Single-Sided · Back-Logo (A4×20)",
+      "features_zh": "单面高光 · A4×20 支持背字"
+    },
+    {
+      "sort": 4,
+      "category_slug": "glossy-photo-paper",
+      "sku_code": "QS-GP230",
+      "name_en": "230g Glossy Inkjet Photo Paper",
+      "name_zh": "230克高光相纸",
+      "gsm": "230 g/m²",
+      "sizes": "A4 / A3",
+      "sheets_per_pack": "20",
+      "packs_per_carton": "60",
+      "moq_en": "Inquiry for MOQ",
+      "moq_zh": "询盘确认",
+      "features_en": "Single-Sided · Back-Logo (A4×20)",
+      "features_zh": "单面高光 · A4×20 支持背字"
+    },
+    {
+      "sort": 5,
+      "category_slug": "glossy-photo-paper",
+      "sku_code": "QS-GP250",
+      "name_en": "250g Heavyweight Glossy Photo Paper",
+      "name_zh": "250克高光相纸",
+      "gsm": "250 g/m²",
+      "sizes": "A4 / A3",
+      "sheets_per_pack": "20",
+      "packs_per_carton": "50",
+      "moq_en": "Inquiry for MOQ",
+      "moq_zh": "询盘确认",
+      "features_en": "Single-Sided · Back-Logo (A4×20)",
+      "features_zh": "单面加厚高光 · A4×20 支持背字"
+    },
+    {
+      "sort": 6,
+      "category_slug": "glossy-photo-paper",
+      "sku_code": "QS-GP300",
+      "name_en": "300g Extra-Heavy Glossy Photo Paper",
+      "name_zh": "300克高光相纸",
+      "gsm": "300 g/m²",
+      "sizes": "A4 / A3",
+      "sheets_per_pack": "20",
+      "packs_per_carton": "50",
+      "moq_en": "Inquiry for MOQ",
+      "moq_zh": "询盘确认",
+      "features_en": "Single-Sided · Back-Logo (A4×20)",
+      "features_zh": "单面特厚高光 · A4×20 支持背字"
+    },
+    {
+      "sort": 7,
+      "category_slug": "glossy-photo-paper",
+      "sku_code": "QS-DGP120",
+      "name_en": "120g Double-Sided Glossy Photo Paper",
+      "name_zh": "120克双面高光相纸",
+      "gsm": "120 g/m²",
+      "sizes": "A4 / A3",
+      "sheets_per_pack": "50 / 100",
+      "packs_per_carton": "40 / 20",
+      "moq_en": "Inquiry for MOQ",
+      "moq_zh": "询盘确认",
+      "features_en": "Double-Sided · Brochures & Flyers",
+      "features_zh": "双面高光 · 彩页画册"
+    },
+    {
+      "sort": 8,
+      "category_slug": "glossy-photo-paper",
+      "sku_code": "QS-DGP140",
+      "name_en": "140g Double-Sided Glossy Photo Paper",
+      "name_zh": "140克双面高光相纸",
+      "gsm": "140 g/m²",
+      "sizes": "A4 / A3",
+      "sheets_per_pack": "50 / 100",
+      "packs_per_carton": "40 / 20",
+      "moq_en": "Inquiry for MOQ",
+      "moq_zh": "询盘确认",
+      "features_en": "Double-Sided · Catalog & Magazine",
+      "features_zh": "双面高光 · 宣传册杂志"
+    },
+    {
+      "sort": 9,
+      "category_slug": "glossy-photo-paper",
+      "sku_code": "QS-DGP160",
+      "name_en": "160g Double-Sided Glossy Photo Paper",
+      "name_zh": "160克双面高光相纸",
+      "gsm": "160 g/m²",
+      "sizes": "A4 / A3",
+      "sheets_per_pack": "50 / 100",
+      "packs_per_carton": "30 / 15",
+      "moq_en": "Inquiry for MOQ",
+      "moq_zh": "询盘确认",
+      "features_en": "Double-Sided · Commercial Prints",
+      "features_zh": "双面高光 · 商业彩印"
+    },
+    {
+      "sort": 10,
+      "category_slug": "glossy-photo-paper",
+      "sku_code": "QS-DGP200",
+      "name_en": "200g Double-Sided Glossy Photo Paper",
+      "name_zh": "200克双面高光相纸",
+      "gsm": "200 g/m²",
+      "sizes": "A4 / A3",
+      "sheets_per_pack": "50",
+      "packs_per_carton": "20",
+      "moq_en": "Inquiry for MOQ",
+      "moq_zh": "询盘确认",
+      "features_en": "Double-Sided · Photo Books & Menus",
+      "features_zh": "双面高光 · 相册菜谱"
+    },
+    {
+      "sort": 11,
+      "category_slug": "glossy-photo-paper",
+      "sku_code": "QS-DGP230",
+      "name_en": "230g Double-Sided Glossy Photo Paper",
+      "name_zh": "230克双面高光相纸",
+      "gsm": "230 g/m²",
+      "sizes": "A4 / A3",
+      "sheets_per_pack": "50",
+      "packs_per_carton": "20",
+      "moq_en": "Inquiry for MOQ",
+      "moq_zh": "询盘确认",
+      "features_en": "Double-Sided · Heavy Album Sheets",
+      "features_zh": "双面加厚 · 影楼相册"
+    },
+    {
+      "sort": 12,
+      "category_slug": "glossy-photo-paper",
+      "sku_code": "QS-DGP250",
+      "name_en": "250g Double-Sided Glossy Photo Paper",
+      "name_zh": "250克双面高光相纸",
+      "gsm": "250 g/m²",
+      "sizes": "A4 / A3",
+      "sheets_per_pack": "50",
+      "packs_per_carton": "20",
+      "moq_en": "Inquiry for MOQ",
+      "moq_zh": "询盘确认",
+      "features_en": "Double-Sided · High Stiffness",
+      "features_zh": "双面高挺度 · 卡片相册"
+    },
+    {
+      "sort": 13,
+      "category_slug": "glossy-photo-paper",
+      "sku_code": "QS-DGP270",
+      "name_en": "270g Double-Sided Glossy Photo Paper",
+      "name_zh": "270克双面高光相纸",
+      "gsm": "270 g/m²",
+      "sizes": "A4 / A3",
+      "sheets_per_pack": "50",
+      "packs_per_carton": "20",
+      "moq_en": "Inquiry for MOQ",
+      "moq_zh": "询盘确认",
+      "features_en": "Double-Sided · Premium Card Grade",
+      "features_zh": "双面高克重 · 精品卡级"
+    },
+    {
+      "sort": 14,
+      "category_slug": "glossy-photo-paper",
+      "sku_code": "QS-DGP300",
+      "name_en": "300g Double-Sided Glossy Photo Paper",
+      "name_zh": "300克双面高光相纸",
+      "gsm": "300 g/m²",
+      "sizes": "A4 / A3",
+      "sheets_per_pack": "50",
+      "packs_per_carton": "20",
+      "moq_en": "Inquiry for MOQ",
+      "moq_zh": "询盘确认",
+      "features_en": "Double-Sided · Heavy Board Grade",
+      "features_zh": "双面特厚 · 封面画册"
+    },
+    {
+      "sort": 15,
+      "category_slug": "matte-inkjet-paper",
+      "sku_code": "QS-MI110",
+      "name_en": "110g Matte Coated Inkjet Paper",
+      "name_zh": "110克彩喷纸",
+      "gsm": "110 g/m²",
+      "sizes": "A4 / A3",
+      "sheets_per_pack": "100",
+      "packs_per_carton": "20",
+      "moq_en": "Inquiry for MOQ",
+      "moq_zh": "询盘确认",
+      "features_en": "Single-Sided Matte · Sharp Text & Graphics",
+      "features_zh": "单面哑光 · 图文清晰不反光"
+    },
+    {
+      "sort": 16,
+      "category_slug": "matte-inkjet-paper",
+      "sku_code": "QS-MI130",
+      "name_en": "130g Matte Coated Inkjet Paper",
+      "name_zh": "130克彩喷纸",
+      "gsm": "130 g/m²",
+      "sizes": "A4 / A3",
+      "sheets_per_pack": "100",
+      "packs_per_carton": "20",
+      "moq_en": "Inquiry for MOQ",
+      "moq_zh": "询盘确认",
+      "features_en": "Single-Sided Matte · Presentation Grade",
+      "features_zh": "单面哑光 · 演示报告级"
+    },
+    {
+      "sort": 17,
+      "category_slug": "matte-inkjet-paper",
+      "sku_code": "QS-LG115",
+      "name_en": "115g Light Glossy Inkjet Paper",
+      "name_zh": "115克亮彩纸",
+      "gsm": "115 g/m²",
+      "sizes": "A4 / A3",
+      "sheets_per_pack": "100",
+      "packs_per_carton": "20",
+      "moq_en": "Inquiry for MOQ",
+      "moq_zh": "询盘确认",
+      "features_en": "Single-Sided Light Gloss · Vivid Color",
+      "features_zh": "单面微光亮彩 · 色彩鲜明"
+    },
+    {
+      "sort": 18,
+      "category_slug": "matte-inkjet-paper",
+      "sku_code": "QS-LG135",
+      "name_en": "135g Light Glossy Inkjet Paper",
+      "name_zh": "135克亮彩纸",
+      "gsm": "135 g/m²",
+      "sizes": "A4 / A3",
+      "sheets_per_pack": "100",
+      "packs_per_carton": "20",
+      "moq_en": "Inquiry for MOQ",
+      "moq_zh": "询盘确认",
+      "features_en": "Single-Sided Light Gloss · Flyer & Leaflet",
+      "features_zh": "单面亮彩 · 传单宣传页"
+    },
+    {
+      "sort": 19,
+      "category_slug": "matte-inkjet-paper",
+      "sku_code": "QS-DMI120",
+      "name_en": "120g Double-Sided Matte Inkjet Paper",
+      "name_zh": "120克双面彩喷纸",
+      "gsm": "120 g/m²",
+      "sizes": "A4 / A3",
+      "sheets_per_pack": "100 / 50",
+      "packs_per_carton": "20 / 40",
+      "moq_en": "Inquiry for MOQ",
+      "moq_zh": "询盘确认",
+      "features_en": "Double-Sided Matte · Zero Glare",
+      "features_zh": "双面哑光彩喷 · 双面无反光"
+    },
+    {
+      "sort": 20,
+      "category_slug": "matte-inkjet-paper",
+      "sku_code": "QS-DMI140",
+      "name_en": "140g Double-Sided Matte Inkjet Paper",
+      "name_zh": "140克双面彩喷纸",
+      "gsm": "140 g/m²",
+      "sizes": "A4 / A3",
+      "sheets_per_pack": "100 / 50",
+      "packs_per_carton": "20 / 40",
+      "moq_en": "Inquiry for MOQ",
+      "moq_zh": "询盘确认",
+      "features_en": "Double-Sided Matte · Reports & Manuals",
+      "features_zh": "双面哑光彩喷 · 手册画册"
+    },
+    {
+      "sort": 21,
+      "category_slug": "inkjet-cardstock",
+      "sku_code": "QS-MC200",
+      "name_en": "200g Matte Inkjet Cardstock",
+      "name_zh": "200克彩喷卡纸",
+      "gsm": "200 g/m²",
+      "sizes": "A4 / A3",
+      "sheets_per_pack": "50",
+      "packs_per_carton": "30",
+      "moq_en": "Inquiry for MOQ",
+      "moq_zh": "询盘确认",
+      "features_en": "Rigid Matte Card · Covers & Certificates",
+      "features_zh": "高挺度哑光卡 · 封面证书"
+    },
+    {
+      "sort": 22,
+      "category_slug": "inkjet-cardstock",
+      "sku_code": "QS-MC230",
+      "name_en": "230g Matte Inkjet Cardstock",
+      "name_zh": "230克彩喷卡纸",
+      "gsm": "230 g/m²",
+      "sizes": "A4 / A3",
+      "sheets_per_pack": "50",
+      "packs_per_carton": "20",
+      "moq_en": "Inquiry for MOQ",
+      "moq_zh": "询盘确认",
+      "features_en": "Heavy Cardstock · Invitations & Menus",
+      "features_zh": "加厚卡纸 · 请柬菜单"
+    },
+    {
+      "sort": 23,
+      "category_slug": "inkjet-cardstock",
+      "sku_code": "QS-MC250",
+      "name_en": "250g Heavy Matte Inkjet Cardstock",
+      "name_zh": "250克彩喷卡纸",
+      "gsm": "250 g/m²",
+      "sizes": "A4 / A3",
+      "sheets_per_pack": "50",
+      "packs_per_carton": "20",
+      "moq_en": "Inquiry for MOQ",
+      "moq_zh": "询盘确认",
+      "features_en": "Thick Matte Card · Business & Greeting Cards",
+      "features_zh": "厚卡级 · 名片贺卡"
+    },
+    {
+      "sort": 24,
+      "category_slug": "inkjet-cardstock",
+      "sku_code": "QS-MC270",
+      "name_en": "270g Heavy Matte Inkjet Cardstock",
+      "name_zh": "270克彩喷卡纸",
+      "gsm": "270 g/m²",
+      "sizes": "A4 / A3",
+      "sheets_per_pack": "50",
+      "packs_per_carton": "20",
+      "moq_en": "Inquiry for MOQ",
+      "moq_zh": "询盘确认",
+      "features_en": "High Bulk Cardstock · Craft & Packaging",
+      "features_zh": "高松厚卡纸 · 包装吊牌"
+    },
+    {
+      "sort": 25,
+      "category_slug": "inkjet-cardstock",
+      "sku_code": "QS-MC300",
+      "name_en": "300g Extra-Heavy Matte Inkjet Cardstock",
+      "name_zh": "300克彩喷卡纸",
+      "gsm": "300 g/m²",
+      "sizes": "A4 / A3",
+      "sheets_per_pack": "50",
+      "packs_per_carton": "20",
+      "moq_en": "Inquiry for MOQ",
+      "moq_zh": "询盘确认",
+      "features_en": "Extra-Rigid 300g Card · Premium Covers",
+      "features_zh": "300g 特厚硬卡 · 精品封面"
+    },
+    {
+      "sort": 26,
+      "category_slug": "c2s-matte-art-paper",
+      "sku_code": "QS-MA120",
+      "name_en": "120g C2S Matte Coated Art Paper",
+      "name_zh": "120克双面哑光铜版纸",
+      "gsm": "120 g/m²",
+      "sizes": "A4 / A3",
+      "sheets_per_pack": "50 / 100",
+      "packs_per_carton": "40 / 20",
+      "moq_en": "Inquiry for MOQ",
+      "moq_zh": "询盘确认",
+      "features_en": "C2S Matte Couche · Brochures",
+      "features_zh": "双面哑光铜版 · 折页彩页"
+    },
+    {
+      "sort": 27,
+      "category_slug": "c2s-matte-art-paper",
+      "sku_code": "QS-MA140",
+      "name_en": "140g C2S Matte Coated Art Paper",
+      "name_zh": "140克双面哑光铜版纸",
+      "gsm": "140 g/m²",
+      "sizes": "A4 / A3",
+      "sheets_per_pack": "50 / 100",
+      "packs_per_carton": "40 / 20",
+      "moq_en": "Inquiry for MOQ",
+      "moq_zh": "询盘确认",
+      "features_en": "C2S Matte Couche · Catalog Pages",
+      "features_zh": "双面哑光铜版 · 画册内页"
+    },
+    {
+      "sort": 28,
+      "category_slug": "c2s-matte-art-paper",
+      "sku_code": "QS-MA160",
+      "name_en": "160g C2S Matte Coated Art Paper",
+      "name_zh": "160克双面哑光铜版纸",
+      "gsm": "160 g/m²",
+      "sizes": "A4 / A3",
+      "sheets_per_pack": "50 / 100",
+      "packs_per_carton": "30 / 15",
+      "moq_en": "Inquiry for MOQ",
+      "moq_zh": "询盘确认",
+      "features_en": "C2S Matte Couche · Commercial Print",
+      "features_zh": "双面哑光铜版 · 商印画册"
+    },
+    {
+      "sort": 29,
+      "category_slug": "c2s-matte-art-paper",
+      "sku_code": "QS-MA180",
+      "name_en": "180g C2S Matte Coated Art Paper",
+      "name_zh": "180克双面哑光铜版纸",
+      "gsm": "180 g/m²",
+      "sizes": "A4 / A3",
+      "sheets_per_pack": "50 / 100",
+      "packs_per_carton": "24 / 12",
+      "moq_en": "Inquiry for MOQ",
+      "moq_zh": "询盘确认",
+      "features_en": "C2S Matte Couche · Magazine & Booklet",
+      "features_zh": "双面哑光铜版 · 期刊画册"
+    },
+    {
+      "sort": 30,
+      "category_slug": "c2s-matte-art-paper",
+      "sku_code": "QS-MA200",
+      "name_en": "200g C2S Matte Coated Art Card",
+      "name_zh": "200克双面哑光铜版纸",
+      "gsm": "200 g/m²",
+      "sizes": "A4 / A3",
+      "sheets_per_pack": "50",
+      "packs_per_carton": "20",
+      "moq_en": "Inquiry for MOQ",
+      "moq_zh": "询盘确认",
+      "features_en": "C2S Matte Art Card · Posters & Covers",
+      "features_zh": "双面哑光铜版卡 · 海报封面"
+    },
+    {
+      "sort": 31,
+      "category_slug": "c2s-matte-art-paper",
+      "sku_code": "QS-MA230",
+      "name_en": "230g C2S Matte Coated Art Card",
+      "name_zh": "230克双面哑光铜版纸",
+      "gsm": "230 g/m²",
+      "sizes": "A4 / A3",
+      "sheets_per_pack": "50",
+      "packs_per_carton": "20",
+      "moq_en": "Inquiry for MOQ",
+      "moq_zh": "询盘确认",
+      "features_en": "C2S Matte Art Card · Rigid Menus",
+      "features_zh": "双面哑光铜版卡 · 菜谱卡片"
+    },
+    {
+      "sort": 32,
+      "category_slug": "c2s-matte-art-paper",
+      "sku_code": "QS-MA260",
+      "name_en": "260g C2S Matte Coated Art Card",
+      "name_zh": "260克双面哑光铜版纸",
+      "gsm": "260 g/m²",
+      "sizes": "A4 / A3",
+      "sheets_per_pack": "50",
+      "packs_per_carton": "20",
+      "moq_en": "Inquiry for MOQ",
+      "moq_zh": "询盘确认",
+      "features_en": "C2S Matte Art Board · Hangtags & Covers",
+      "features_zh": "双面哑光铜版卡 · 吊牌封面"
+    },
+    {
+      "sort": 33,
+      "category_slug": "c2s-matte-art-paper",
+      "sku_code": "QS-MA300",
+      "name_en": "300g C2S Heavy Matte Art Board",
+      "name_zh": "300克双面哑光铜版纸",
+      "gsm": "300 g/m²",
+      "sizes": "A4 / A3",
+      "sheets_per_pack": "50",
+      "packs_per_carton": "20",
+      "moq_en": "Inquiry for MOQ",
+      "moq_zh": "询盘确认",
+      "features_en": "C2S 300g Art Board · Business Cards & Covers",
+      "features_zh": "300g 双面哑光铜版硬卡"
+    },
+    {
+      "sort": 34,
+      "category_slug": "adhesive-pearl-paper",
+      "sku_code": "QS-SA130",
+      "name_en": "130g Self-Adhesive Matte Inkjet Sticker Paper",
+      "name_zh": "130克背胶彩喷纸",
+      "gsm": "130 g/m²",
+      "sizes": "A4 / A3",
+      "sheets_per_pack": "50",
+      "packs_per_carton": "20",
+      "moq_en": "Inquiry for MOQ",
+      "moq_zh": "询盘确认",
+      "features_en": "Strong Adhesive · Matte Label & Sticker",
+      "features_zh": "强粘背胶 · 哑光贴纸标签"
+    },
+    {
+      "sort": 35,
+      "category_slug": "adhesive-pearl-paper",
+      "sku_code": "QS-SA135",
+      "name_en": "135g Self-Adhesive Glossy Photo Sticker Paper",
+      "name_zh": "135克背胶高光相纸",
+      "gsm": "135 g/m²",
+      "sizes": "A4 / A3",
+      "sheets_per_pack": "50",
+      "packs_per_carton": "20",
+      "moq_en": "Inquiry for MOQ",
+      "moq_zh": "询盘确认",
+      "features_en": "High-Gloss Adhesive · Photo Stickers",
+      "features_zh": "高光强粘背胶 · 照片贴纸"
+    },
+    {
+      "sort": 36,
+      "category_slug": "adhesive-pearl-paper",
+      "sku_code": "QS-PR250",
+      "name_en": "250g Metallic Pearl Photo Paper (Gold/Silver)",
+      "name_zh": "250克喷墨打印珠光纸（金，银）",
+      "gsm": "250 g/m²",
+      "sizes": "A4 / A3",
+      "sheets_per_pack": "50",
+      "packs_per_carton": "20",
+      "moq_en": "Inquiry for MOQ",
+      "moq_zh": "询盘确认",
+      "features_en": "Gold / Silver Shimmer · Luxury Print",
+      "features_zh": "金银珠光光泽 · 高端精品印制"
+    },
+    {
+      "sort": 37,
+      "category_slug": "adhesive-pearl-paper",
+      "sku_code": "QS-MP80A",
+      "name_en": "80g Multi-Purpose Inkjet/Laser/Copy Paper",
+      "name_zh": "80克喷墨，激光，复印多用纸",
+      "gsm": "80 g/m²",
+      "sizes": "A4 / A3",
+      "sheets_per_pack": "100",
+      "packs_per_carton": "40",
+      "moq_en": "Inquiry for MOQ",
+      "moq_zh": "询盘确认",
+      "features_en": "Inkjet · Laser · Copier Universal",
+      "features_zh": "喷墨/激光/复印三合一多用"
+    },
+    {
+      "sort": 38,
+      "category_slug": "adhesive-pearl-paper",
+      "sku_code": "QS-MP80B",
+      "name_en": "80g Multi-Purpose Office Ream Paper",
+      "name_zh": "80克喷墨，激光，复印多用纸（令装）",
+      "gsm": "80 g/m²",
+      "sizes": "A4 / A3",
+      "sheets_per_pack": "500",
+      "packs_per_carton": "5",
+      "moq_en": "Inquiry for MOQ",
+      "moq_zh": "询盘确认",
+      "features_en": "500 Sheets/Ream · Bulk Office Supply",
+      "features_zh": "500张令装 · 办公大宗供应"
+    }
+  ],
+  "faqs": [
+    {
+      "sort": 1,
+      "q_en": "What sheet sizes are available across Haining Qisheng's 38 product grades?",
+      "a_en": "All 38 standardized catalog SKUs across our five product lines are supplied in both A4 and A3 cut sheets.",
+      "q_zh": "海宁骐盛全系 38 款产品支持哪些平张尺寸？",
+      "a_zh": "五大产品线全部 38 款标准型号均统一支持 A4 与 A3 两种平张规格。"
+    },
+    {
+      "sort": 2,
+      "q_en": "Do you support OEM private-label packaging and back-logo printing?",
+      "a_en": "Yes. We support custom full-color brand insert sheets inside inner packs",
+      "q_zh": "custom export carton shipping marks",
+      "a_zh": "and custom back-logo printing on A4 20-sheet glossy photo paper packs."
+    },
+    {
+      "sort": 3,
+      "q_en": "Why are wholesale prices not listed publicly on the website?",
+      "a_en": "Haining Qisheng New Material Co.",
+      "q_zh": "Ltd. supplies B2B wholesalers",
+      "a_zh": "importers"
+    },
+    {
+      "sort": 4,
+      "q_en": "Can we mix multiple categories or GSM grades in one LCL or container shipment?",
+      "a_en": "Yes. Buyers can combine cartons of glossy photo paper",
+      "q_zh": "matte inkjet paper",
+      "a_zh": "200–300g cardstock"
+    },
+    {
+      "sort": 5,
+      "q_en": "How can importers request A4/A3 print-test samples and exact MOQ?",
+      "a_en": "Submit your target SKU codes (such as QS-GP230",
+      "q_zh": "QS-DGP270",
+      "a_zh": "QS-MA200"
+    }
+  ]
+}

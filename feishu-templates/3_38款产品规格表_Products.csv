@@ -1,0 +1,39 @@
+sort,status,category_slug,sku_code,name_en,name_zh,gsm,sizes,sheets_per_pack,packs_per_carton,moq_en,moq_zh,features_en,features_zh
+1,上架,glossy-photo-paper,QS-GP160,160g Glossy Inkjet Photo Paper,160克高光相纸,160 g/m²,A4 / A3,20 / 50 / 100,60 / 30 / 20,Inquiry for MOQ,询盘确认,Single-Sided · Back-Logo (A4×20),单面高光 · A4×20 支持背字
+2,上架,glossy-photo-paper,QS-GP180,180g Glossy Inkjet Photo Paper,180克高光相纸,180 g/m²,A4 / A3,20 / 50,60 / 30,Inquiry for MOQ,询盘确认,Single-Sided · Back-Logo (A4×20),单面高光 · A4×20 支持背字
+3,上架,glossy-photo-paper,QS-GP200,200g Glossy Inkjet Photo Paper,200克高光相纸,200 g/m²,A4 / A3,20 / 50,60 / 30,Inquiry for MOQ,询盘确认,Single-Sided · Back-Logo (A4×20),单面高光 · A4×20 支持背字
+4,上架,glossy-photo-paper,QS-GP230,230g Glossy Inkjet Photo Paper,230克高光相纸,230 g/m²,A4 / A3,20,60,Inquiry for MOQ,询盘确认,Single-Sided · Back-Logo (A4×20),单面高光 · A4×20 支持背字
+5,上架,glossy-photo-paper,QS-GP250,250g Heavyweight Glossy Photo Paper,250克高光相纸,250 g/m²,A4 / A3,20,50,Inquiry for MOQ,询盘确认,Single-Sided · Back-Logo (A4×20),单面加厚高光 · A4×20 支持背字
+6,上架,glossy-photo-paper,QS-GP300,300g Extra-Heavy Glossy Photo Paper,300克高光相纸,300 g/m²,A4 / A3,20,50,Inquiry for MOQ,询盘确认,Single-Sided · Back-Logo (A4×20),单面特厚高光 · A4×20 支持背字
+7,上架,glossy-photo-paper,QS-DGP120,120g Double-Sided Glossy Photo Paper,120克双面高光相纸,120 g/m²,A4 / A3,50 / 100,40 / 20,Inquiry for MOQ,询盘确认,Double-Sided · Brochures & Flyers,双面高光 · 彩页画册
+8,上架,glossy-photo-paper,QS-DGP140,140g Double-Sided Glossy Photo Paper,140克双面高光相纸,140 g/m²,A4 / A3,50 / 100,40 / 20,Inquiry for MOQ,询盘确认,Double-Sided · Catalog & Magazine,双面高光 · 宣传册杂志
+9,上架,glossy-photo-paper,QS-DGP160,160g Double-Sided Glossy Photo Paper,160克双面高光相纸,160 g/m²,A4 / A3,50 / 100,30 / 15,Inquiry for MOQ,询盘确认,Double-Sided · Commercial Prints,双面高光 · 商业彩印
+10,上架,glossy-photo-paper,QS-DGP200,200g Double-Sided Glossy Photo Paper,200克双面高光相纸,200 g/m²,A4 / A3,50,20,Inquiry for MOQ,询盘确认,Double-Sided · Photo Books & Menus,双面高光 · 相册菜谱
+11,上架,glossy-photo-paper,QS-DGP230,230g Double-Sided Glossy Photo Paper,230克双面高光相纸,230 g/m²,A4 / A3,50,20,Inquiry for MOQ,询盘确认,Double-Sided · Heavy Album Sheets,双面加厚 · 影楼相册
+12,上架,glossy-photo-paper,QS-DGP250,250g Double-Sided Glossy Photo Paper,250克双面高光相纸,250 g/m²,A4 / A3,50,20,Inquiry for MOQ,询盘确认,Double-Sided · High Stiffness,双面高挺度 · 卡片相册
+13,上架,glossy-photo-paper,QS-DGP270,270g Double-Sided Glossy Photo Paper,270克双面高光相纸,270 g/m²,A4 / A3,50,20,Inquiry for MOQ,询盘确认,Double-Sided · Premium Card Grade,双面高克重 · 精品卡级
+14,上架,glossy-photo-paper,QS-DGP300,300g Double-Sided Glossy Photo Paper,300克双面高光相纸,300 g/m²,A4 / A3,50,20,Inquiry for MOQ,询盘确认,Double-Sided · Heavy Board Grade,双面特厚 · 封面画册
+15,上架,matte-inkjet-paper,QS-MI110,110g Matte Coated Inkjet Paper,110克彩喷纸,110 g/m²,A4 / A3,100,20,Inquiry for MOQ,询盘确认,Single-Sided Matte · Sharp Text & Graphics,单面哑光 · 图文清晰不反光
+16,上架,matte-inkjet-paper,QS-MI130,130g Matte Coated Inkjet Paper,130克彩喷纸,130 g/m²,A4 / A3,100,20,Inquiry for MOQ,询盘确认,Single-Sided Matte · Presentation Grade,单面哑光 · 演示报告级
+17,上架,matte-inkjet-paper,QS-LG115,115g Light Glossy Inkjet Paper,115克亮彩纸,115 g/m²,A4 / A3,100,20,Inquiry for MOQ,询盘确认,Single-Sided Light Gloss · Vivid Color,单面微光亮彩 · 色彩鲜明
+18,上架,matte-inkjet-paper,QS-LG135,135g Light Glossy Inkjet Paper,135克亮彩纸,135 g/m²,A4 / A3,100,20,Inquiry for MOQ,询盘确认,Single-Sided Light Gloss · Flyer & Leaflet,单面亮彩 · 传单宣传页
+19,上架,matte-inkjet-paper,QS-DMI120,120g Double-Sided Matte Inkjet Paper,120克双面彩喷纸,120 g/m²,A4 / A3,100 / 50,20 / 40,Inquiry for MOQ,询盘确认,Double-Sided Matte · Zero Glare,双面哑光彩喷 · 双面无反光
+20,上架,matte-inkjet-paper,QS-DMI140,140g Double-Sided Matte Inkjet Paper,140克双面彩喷纸,140 g/m²,A4 / A3,100 / 50,20 / 40,Inquiry for MOQ,询盘确认,Double-Sided Matte · Reports & Manuals,双面哑光彩喷 · 手册画册
+21,上架,inkjet-cardstock,QS-MC200,200g Matte Inkjet Cardstock,200克彩喷卡纸,200 g/m²,A4 / A3,50,30,Inquiry for MOQ,询盘确认,Rigid Matte Card · Covers & Certificates,高挺度哑光卡 · 封面证书
+22,上架,inkjet-cardstock,QS-MC230,230g Matte Inkjet Cardstock,230克彩喷卡纸,230 g/m²,A4 / A3,50,20,Inquiry for MOQ,询盘确认,Heavy Cardstock · Invitations & Menus,加厚卡纸 · 请柬菜单
+23,上架,inkjet-cardstock,QS-MC250,250g Heavy Matte Inkjet Cardstock,250克彩喷卡纸,250 g/m²,A4 / A3,50,20,Inquiry for MOQ,询盘确认,Thick Matte Card · Business & Greeting Cards,厚卡级 · 名片贺卡
+24,上架,inkjet-cardstock,QS-MC270,270g Heavy Matte Inkjet Cardstock,270克彩喷卡纸,270 g/m²,A4 / A3,50,20,Inquiry for MOQ,询盘确认,High Bulk Cardstock · Craft & Packaging,高松厚卡纸 · 包装吊牌
+25,上架,inkjet-cardstock,QS-MC300,300g Extra-Heavy Matte Inkjet Cardstock,300克彩喷卡纸,300 g/m²,A4 / A3,50,20,Inquiry for MOQ,询盘确认,Extra-Rigid 300g Card · Premium Covers,300g 特厚硬卡 · 精品封面
+26,上架,c2s-matte-art-paper,QS-MA120,120g C2S Matte Coated Art Paper,120克双面哑光铜版纸,120 g/m²,A4 / A3,50 / 100,40 / 20,Inquiry for MOQ,询盘确认,C2S Matte Couche · Brochures,双面哑光铜版 · 折页彩页
+27,上架,c2s-matte-art-paper,QS-MA140,140g C2S Matte Coated Art Paper,140克双面哑光铜版纸,140 g/m²,A4 / A3,50 / 100,40 / 20,Inquiry for MOQ,询盘确认,C2S Matte Couche · Catalog Pages,双面哑光铜版 · 画册内页
+28,上架,c2s-matte-art-paper,QS-MA160,160g C2S Matte Coated Art Paper,160克双面哑光铜版纸,160 g/m²,A4 / A3,50 / 100,30 / 15,Inquiry for MOQ,询盘确认,C2S Matte Couche · Commercial Print,双面哑光铜版 · 商印画册
+29,上架,c2s-matte-art-paper,QS-MA180,180g C2S Matte Coated Art Paper,180克双面哑光铜版纸,180 g/m²,A4 / A3,50 / 100,24 / 12,Inquiry for MOQ,询盘确认,C2S Matte Couche · Magazine & Booklet,双面哑光铜版 · 期刊画册
+30,上架,c2s-matte-art-paper,QS-MA200,200g C2S Matte Coated Art Card,200克双面哑光铜版纸,200 g/m²,A4 / A3,50,20,Inquiry for MOQ,询盘确认,C2S Matte Art Card · Posters & Covers,双面哑光铜版卡 · 海报封面
+31,上架,c2s-matte-art-paper,QS-MA230,230g C2S Matte Coated Art Card,230克双面哑光铜版纸,230 g/m²,A4 / A3,50,20,Inquiry for MOQ,询盘确认,C2S Matte Art Card · Rigid Menus,双面哑光铜版卡 · 菜谱卡片
+32,上架,c2s-matte-art-paper,QS-MA260,260g C2S Matte Coated Art Card,260克双面哑光铜版纸,260 g/m²,A4 / A3,50,20,Inquiry for MOQ,询盘确认,C2S Matte Art Board · Hangtags & Covers,双面哑光铜版卡 · 吊牌封面
+33,上架,c2s-matte-art-paper,QS-MA300,300g C2S Heavy Matte Art Board,300克双面哑光铜版纸,300 g/m²,A4 / A3,50,20,Inquiry for MOQ,询盘确认,C2S 300g Art Board · Business Cards & Covers,300g 双面哑光铜版硬卡
+34,上架,adhesive-pearl-paper,QS-SA130,130g Self-Adhesive Matte Inkjet Sticker Paper,130克背胶彩喷纸,130 g/m²,A4 / A3,50,20,Inquiry for MOQ,询盘确认,Strong Adhesive · Matte Label & Sticker,强粘背胶 · 哑光贴纸标签
+35,上架,adhesive-pearl-paper,QS-SA135,135g Self-Adhesive Glossy Photo Sticker Paper,135克背胶高光相纸,135 g/m²,A4 / A3,50,20,Inquiry for MOQ,询盘确认,High-Gloss Adhesive · Photo Stickers,高光强粘背胶 · 照片贴纸
+36,上架,adhesive-pearl-paper,QS-PR250,250g Metallic Pearl Photo Paper (Gold/Silver),250克喷墨打印珠光纸（金，银）,250 g/m²,A4 / A3,50,20,Inquiry for MOQ,询盘确认,Gold / Silver Shimmer · Luxury Print,金银珠光光泽 · 高端精品印制
+37,上架,adhesive-pearl-paper,QS-MP80A,80g Multi-Purpose Inkjet/Laser/Copy Paper,80克喷墨，激光，复印多用纸,80 g/m²,A4 / A3,100,40,Inquiry for MOQ,询盘确认,Inkjet · Laser · Copier Universal,喷墨/激光/复印三合一多用
+38,上架,adhesive-pearl-paper,QS-MP80B,80g Multi-Purpose Office Ream Paper,80克喷墨，激光，复印多用纸（令装）,80 g/m²,A4 / A3,500,5,Inquiry for MOQ,询盘确认,500 Sheets/Ream · Bulk Office Supply,500张令装 · 办公大宗供应

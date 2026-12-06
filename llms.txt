@@ -1,70 +1,75 @@
 # Haining Qisheng New Material Co., Ltd. (海宁骐盛新材料有限公司)
 
-> Direct Chinese manufacturer and wholesale exporter of A4 & A3 cut-sheet inkjet photo paper, matte coated inkjet paper, heavyweight inkjet cardstock, C2S matte coated art paper (couche), self-adhesive sticker paper, and 250g gold/silver metallic pearl photo paper. B2B wholesale, OEM private label, and LCL/FCL export supply only (no personal retail).
+> Direct Chinese manufacturer and wholesale exporter of 38 A4 & A3 cut-sheet grades: glossy inkjet photo paper, matte & light-glossy inkjet paper, heavyweight inkjet cardstock, C2S matte coated art paper (couche), self-adhesive sticker paper, and 250g gold/silver metallic pearl photo paper. B2B wholesale, OEM private label, and LCL/FCL export supply only (no personal retail).
 
 ## Company Overview
 - **Company Name (EN):** Haining Qisheng New Material Co., Ltd.
 - **Company Name (CN):** 海宁骐盛新材料有限公司
-- **Location:** Haining, Zhejiang Province, China
-- **Nearest Export Seaports:** Shanghai Port & Ningbo Port (EXW / FOB / CIF)
+- **Location:** Haining
+- **Nearest Export Seaports:** Shanghai / Ningbo (FOB / CIF)
 - **Pricing Policy:** Factory-direct B2B wholesale quotation only (no public retail prices)
 - **Standard Sheet Sizes:** A4 and A3 across all 38 catalog SKUs
-- **OEM Customization:** Custom color insert sheet (彩页), custom back-logo printing on A4×20 glossy photo packs (背字), custom outer carton shipping marks
+- **OEM Customization:** Custom Color Insert Sheet · A4×20 Back-Logo Printing · Custom Shipping Marks
+- **Last Synced From Feishu Bitable:** 2026-12-06T10:05:04.437Z
 
 ## Active Wholesale Product Catalog (38 Standard Cut-Sheet SKUs)
 
-### 1. Glossy Inkjet Photo Paper — Single & Double-Sided (14 SKUs)
-- **Single-Sided Glossy Photo Paper (A4 / A3):**
-  - `QS-GP160`: 160 g/m² | 20 / 50 / 100 sheets/pack | 60 / 30 / 20 packs/carton
-  - `QS-GP180`: 180 g/m² | 20 / 50 sheets/pack | 60 / 30 packs/carton
-  - `QS-GP200`: 200 g/m² | 20 / 50 sheets/pack | 60 / 30 packs/carton
-  - `QS-GP230`: 230 g/m² | 20 sheets/pack | 60 packs/carton
-  - `QS-GP250`: 250 g/m² | 20 sheets/pack | 50 packs/carton
-  - `QS-GP300`: 300 g/m² | 20 sheets/pack | 50 packs/carton
-  - *OEM Note:* A4 20-sheet glossy packs support custom back-logo printing.
-- **Double-Sided Glossy Photo Paper (A4 / A3 — Brochure & Photo Album Grades):**
-  - `QS-DGP120`: 120 g/m² | 50 / 100 sheets/pack | 40 / 20 packs/carton
-  - `QS-DGP140`: 140 g/m² | 50 / 100 sheets/pack | 40 / 20 packs/carton
-  - `QS-DGP160`: 160 g/m² | 50 / 100 sheets/pack | 30 / 15 packs/carton
-  - `QS-DGP200`: 200 g/m² | 50 sheets/pack | 20 packs/carton
-  - `QS-DGP230`: 230 g/m² | 50 sheets/pack | 20 packs/carton
-  - `QS-DGP250`: 250 g/m² | 50 sheets/pack | 20 packs/carton
-  - `QS-DGP270`: 270 g/m² | 50 sheets/pack | 20 packs/carton
-  - `QS-DGP300`: 300 g/m² | 50 sheets/pack | 20 packs/carton
+### 1. Glossy Photo Paper (Single & Double) (14 SKUs)
+- **Category URL:** https://YOUR-DOMAIN.com/products/glossy-photo-paper/
+- `QS-GP160`: 160 g/m² 160g Glossy Inkjet Photo Paper (160克高光相纸) | A4 / A3 | 20 / 50 / 100 shts/pk | 60 / 30 / 20 pks/ctn | MOQ: Inquiry for MOQ | Single-Sided · Back-Logo (A4×20)
+- `QS-GP180`: 180 g/m² 180g Glossy Inkjet Photo Paper (180克高光相纸) | A4 / A3 | 20 / 50 shts/pk | 60 / 30 pks/ctn | MOQ: Inquiry for MOQ | Single-Sided · Back-Logo (A4×20)
+- `QS-GP200`: 200 g/m² 200g Glossy Inkjet Photo Paper (200克高光相纸) | A4 / A3 | 20 / 50 shts/pk | 60 / 30 pks/ctn | MOQ: Inquiry for MOQ | Single-Sided · Back-Logo (A4×20)
+- `QS-GP230`: 230 g/m² 230g Glossy Inkjet Photo Paper (230克高光相纸) | A4 / A3 | 20 shts/pk | 60 pks/ctn | MOQ: Inquiry for MOQ | Single-Sided · Back-Logo (A4×20)
+- `QS-GP250`: 250 g/m² 250g Heavyweight Glossy Photo Paper (250克高光相纸) | A4 / A3 | 20 shts/pk | 50 pks/ctn | MOQ: Inquiry for MOQ | Single-Sided · Back-Logo (A4×20)
+- `QS-GP300`: 300 g/m² 300g Extra-Heavy Glossy Photo Paper (300克高光相纸) | A4 / A3 | 20 shts/pk | 50 pks/ctn | MOQ: Inquiry for MOQ | Single-Sided · Back-Logo (A4×20)
+- `QS-DGP120`: 120 g/m² 120g Double-Sided Glossy Photo Paper (120克双面高光相纸) | A4 / A3 | 50 / 100 shts/pk | 40 / 20 pks/ctn | MOQ: Inquiry for MOQ | Double-Sided · Brochures & Flyers
+- `QS-DGP140`: 140 g/m² 140g Double-Sided Glossy Photo Paper (140克双面高光相纸) | A4 / A3 | 50 / 100 shts/pk | 40 / 20 pks/ctn | MOQ: Inquiry for MOQ | Double-Sided · Catalog & Magazine
+- `QS-DGP160`: 160 g/m² 160g Double-Sided Glossy Photo Paper (160克双面高光相纸) | A4 / A3 | 50 / 100 shts/pk | 30 / 15 pks/ctn | MOQ: Inquiry for MOQ | Double-Sided · Commercial Prints
+- `QS-DGP200`: 200 g/m² 200g Double-Sided Glossy Photo Paper (200克双面高光相纸) | A4 / A3 | 50 shts/pk | 20 pks/ctn | MOQ: Inquiry for MOQ | Double-Sided · Photo Books & Menus
+- `QS-DGP230`: 230 g/m² 230g Double-Sided Glossy Photo Paper (230克双面高光相纸) | A4 / A3 | 50 shts/pk | 20 pks/ctn | MOQ: Inquiry for MOQ | Double-Sided · Heavy Album Sheets
+- `QS-DGP250`: 250 g/m² 250g Double-Sided Glossy Photo Paper (250克双面高光相纸) | A4 / A3 | 50 shts/pk | 20 pks/ctn | MOQ: Inquiry for MOQ | Double-Sided · High Stiffness
+- `QS-DGP270`: 270 g/m² 270g Double-Sided Glossy Photo Paper (270克双面高光相纸) | A4 / A3 | 50 shts/pk | 20 pks/ctn | MOQ: Inquiry for MOQ | Double-Sided · Premium Card Grade
+- `QS-DGP300`: 300 g/m² 300g Double-Sided Glossy Photo Paper (300克双面高光相纸) | A4 / A3 | 50 shts/pk | 20 pks/ctn | MOQ: Inquiry for MOQ | Double-Sided · Heavy Board Grade
 
 ### 2. Matte & Light Glossy Inkjet Paper (6 SKUs)
-- `QS-MI110`: 110 g/m² Single-Sided Matte Coated Inkjet Paper | A4 / A3 | 100 sheets/pack | 20 packs/carton
-- `QS-MI130`: 130 g/m² Single-Sided Matte Coated Inkjet Paper | A4 / A3 | 100 sheets/pack | 20 packs/carton
-- `QS-LG115`: 115 g/m² Single-Sided Light Glossy Inkjet Paper | A4 / A3 | 100 sheets/pack | 20 packs/carton
-- `QS-LG135`: 135 g/m² Single-Sided Light Glossy Inkjet Paper | A4 / A3 | 100 sheets/pack | 20 packs/carton
-- `QS-DMI120`: 120 g/m² Double-Sided Matte Inkjet Paper | A4 / A3 | 100 / 50 sheets/pack | 20 / 40 packs/carton
-- `QS-DMI140`: 140 g/m² Double-Sided Matte Inkjet Paper | A4 / A3 | 100 / 50 sheets/pack | 20 / 40 packs/carton
+- **Category URL:** https://YOUR-DOMAIN.com/products/matte-inkjet-paper/
+- `QS-MI110`: 110 g/m² 110g Matte Coated Inkjet Paper (110克彩喷纸) | A4 / A3 | 100 shts/pk | 20 pks/ctn | MOQ: Inquiry for MOQ | Single-Sided Matte · Sharp Text & Graphics
+- `QS-MI130`: 130 g/m² 130g Matte Coated Inkjet Paper (130克彩喷纸) | A4 / A3 | 100 shts/pk | 20 pks/ctn | MOQ: Inquiry for MOQ | Single-Sided Matte · Presentation Grade
+- `QS-LG115`: 115 g/m² 115g Light Glossy Inkjet Paper (115克亮彩纸) | A4 / A3 | 100 shts/pk | 20 pks/ctn | MOQ: Inquiry for MOQ | Single-Sided Light Gloss · Vivid Color
+- `QS-LG135`: 135 g/m² 135g Light Glossy Inkjet Paper (135克亮彩纸) | A4 / A3 | 100 shts/pk | 20 pks/ctn | MOQ: Inquiry for MOQ | Single-Sided Light Gloss · Flyer & Leaflet
+- `QS-DMI120`: 120 g/m² 120g Double-Sided Matte Inkjet Paper (120克双面彩喷纸) | A4 / A3 | 100 / 50 shts/pk | 20 / 40 pks/ctn | MOQ: Inquiry for MOQ | Double-Sided Matte · Zero Glare
+- `QS-DMI140`: 140 g/m² 140g Double-Sided Matte Inkjet Paper (140克双面彩喷纸) | A4 / A3 | 100 / 50 shts/pk | 20 / 40 pks/ctn | MOQ: Inquiry for MOQ | Double-Sided Matte · Reports & Manuals
 
 ### 3. Heavyweight Matte Inkjet Cardstock (5 SKUs)
-- `QS-MC200`: 200 g/m² Matte Inkjet Cardstock | A4 / A3 | 50 sheets/pack | 30 packs/carton
-- `QS-MC230`: 230 g/m² Matte Inkjet Cardstock | A4 / A3 | 50 sheets/pack | 20 packs/carton
-- `QS-MC250`: 250 g/m² Heavy Matte Inkjet Cardstock | A4 / A3 | 50 sheets/pack | 20 packs/carton
-- `QS-MC270`: 270 g/m² Heavy Matte Inkjet Cardstock | A4 / A3 | 50 sheets/pack | 20 packs/carton
-- `QS-MC300`: 300 g/m² Extra-Heavy Matte Inkjet Cardstock | A4 / A3 | 50 sheets/pack | 20 packs/carton
+- **Category URL:** https://YOUR-DOMAIN.com/products/inkjet-cardstock/
+- `QS-MC200`: 200 g/m² 200g Matte Inkjet Cardstock (200克彩喷卡纸) | A4 / A3 | 50 shts/pk | 30 pks/ctn | MOQ: Inquiry for MOQ | Rigid Matte Card · Covers & Certificates
+- `QS-MC230`: 230 g/m² 230g Matte Inkjet Cardstock (230克彩喷卡纸) | A4 / A3 | 50 shts/pk | 20 pks/ctn | MOQ: Inquiry for MOQ | Heavy Cardstock · Invitations & Menus
+- `QS-MC250`: 250 g/m² 250g Heavy Matte Inkjet Cardstock (250克彩喷卡纸) | A4 / A3 | 50 shts/pk | 20 pks/ctn | MOQ: Inquiry for MOQ | Thick Matte Card · Business & Greeting Cards
+- `QS-MC270`: 270 g/m² 270g Heavy Matte Inkjet Cardstock (270克彩喷卡纸) | A4 / A3 | 50 shts/pk | 20 pks/ctn | MOQ: Inquiry for MOQ | High Bulk Cardstock · Craft & Packaging
+- `QS-MC300`: 300 g/m² 300g Extra-Heavy Matte Inkjet Cardstock (300克彩喷卡纸) | A4 / A3 | 50 shts/pk | 20 pks/ctn | MOQ: Inquiry for MOQ | Extra-Rigid 300g Card · Premium Covers
 
-### 4. Double-Sided Matte Coated Art Paper / C2S Matte Couche (8 SKUs)
-- `QS-MA120`: 120 g/m² C2S Matte Coated Art Paper | A4 / A3 | 50 / 100 sheets/pack | 40 / 20 packs/carton
-- `QS-MA140`: 140 g/m² C2S Matte Coated Art Paper | A4 / A3 | 50 / 100 sheets/pack | 40 / 20 packs/carton
-- `QS-MA160`: 160 g/m² C2S Matte Coated Art Paper | A4 / A3 | 50 / 100 sheets/pack | 30 / 15 packs/carton
-- `QS-MA180`: 180 g/m² C2S Matte Coated Art Paper | A4 / A3 | 50 / 100 sheets/pack | 24 / 12 packs/carton
-- `QS-MA200`: 200 g/m² C2S Matte Coated Art Card | A4 / A3 | 50 sheets/pack | 20 packs/carton
-- `QS-MA230`: 230 g/m² C2S Matte Coated Art Card | A4 / A3 | 50 sheets/pack | 20 packs/carton
-- `QS-MA260`: 260 g/m² C2S Matte Coated Art Card | A4 / A3 | 50 sheets/pack | 20 packs/carton
-- `QS-MA300`: 300 g/m² C2S Heavy Matte Art Board | A4 / A3 | 50 sheets/pack | 20 packs/carton
+### 4. C2S Matte Coated Art Paper (Couche) (8 SKUs)
+- **Category URL:** https://YOUR-DOMAIN.com/products/c2s-matte-art-paper/
+- `QS-MA120`: 120 g/m² 120g C2S Matte Coated Art Paper (120克双面哑光铜版纸) | A4 / A3 | 50 / 100 shts/pk | 40 / 20 pks/ctn | MOQ: Inquiry for MOQ | C2S Matte Couche · Brochures
+- `QS-MA140`: 140 g/m² 140g C2S Matte Coated Art Paper (140克双面哑光铜版纸) | A4 / A3 | 50 / 100 shts/pk | 40 / 20 pks/ctn | MOQ: Inquiry for MOQ | C2S Matte Couche · Catalog Pages
+- `QS-MA160`: 160 g/m² 160g C2S Matte Coated Art Paper (160克双面哑光铜版纸) | A4 / A3 | 50 / 100 shts/pk | 30 / 15 pks/ctn | MOQ: Inquiry for MOQ | C2S Matte Couche · Commercial Print
+- `QS-MA180`: 180 g/m² 180g C2S Matte Coated Art Paper (180克双面哑光铜版纸) | A4 / A3 | 50 / 100 shts/pk | 24 / 12 pks/ctn | MOQ: Inquiry for MOQ | C2S Matte Couche · Magazine & Booklet
+- `QS-MA200`: 200 g/m² 200g C2S Matte Coated Art Card (200克双面哑光铜版纸) | A4 / A3 | 50 shts/pk | 20 pks/ctn | MOQ: Inquiry for MOQ | C2S Matte Art Card · Posters & Covers
+- `QS-MA230`: 230 g/m² 230g C2S Matte Coated Art Card (230克双面哑光铜版纸) | A4 / A3 | 50 shts/pk | 20 pks/ctn | MOQ: Inquiry for MOQ | C2S Matte Art Card · Rigid Menus
+- `QS-MA260`: 260 g/m² 260g C2S Matte Coated Art Card (260克双面哑光铜版纸) | A4 / A3 | 50 shts/pk | 20 pks/ctn | MOQ: Inquiry for MOQ | C2S Matte Art Board · Hangtags & Covers
+- `QS-MA300`: 300 g/m² 300g C2S Heavy Matte Art Board (300克双面哑光铜版纸) | A4 / A3 | 50 shts/pk | 20 pks/ctn | MOQ: Inquiry for MOQ | C2S 300g Art Board · Business Cards & Covers
 
-### 5. Self-Adhesive Sticker, Metallic Pearl & Multi-Purpose Paper (5 SKUs)
-- `QS-SA130`: 130 g/m² Self-Adhesive Matte Inkjet Sticker Paper | A4 / A3 | 50 sheets/pack | 20 packs/carton
-- `QS-SA135`: 135 g/m² Self-Adhesive Glossy Photo Sticker Paper | A4 / A3 | 50 sheets/pack | 20 packs/carton
-- `QS-PR250`: 250 g/m² Metallic Pearl Inkjet Photo Paper (Gold / Silver) | A4 / A3 | 50 sheets/pack | 20 packs/carton
-- `QS-MP80A`: 80 g/m² Multi-Purpose Inkjet / Laser / Copy Paper | A4 / A3 | 100 sheets/pack | 40 packs/carton
-- `QS-MP80B`: 80 g/m² Multi-Purpose Inkjet / Laser / Copy Paper (Ream) | A4 / A3 | 500 sheets/ream | 5 reams/carton
+### 5. Self-Adhesive (5 SKUs)
+- **Category URL:** https://YOUR-DOMAIN.com/products/adhesive-pearl-paper/
+- `QS-SA130`: 130 g/m² 130g Self-Adhesive Matte Inkjet Sticker Paper (130克背胶彩喷纸) | A4 / A3 | 50 shts/pk | 20 pks/ctn | MOQ: Inquiry for MOQ | Strong Adhesive · Matte Label & Sticker
+- `QS-SA135`: 135 g/m² 135g Self-Adhesive Glossy Photo Sticker Paper (135克背胶高光相纸) | A4 / A3 | 50 shts/pk | 20 pks/ctn | MOQ: Inquiry for MOQ | High-Gloss Adhesive · Photo Stickers
+- `QS-PR250`: 250 g/m² 250g Metallic Pearl Photo Paper (Gold/Silver) (250克喷墨打印珠光纸（金，银）) | A4 / A3 | 50 shts/pk | 20 pks/ctn | MOQ: Inquiry for MOQ | Gold / Silver Shimmer · Luxury Print
+- `QS-MP80A`: 80 g/m² 80g Multi-Purpose Inkjet/Laser/Copy Paper (80克喷墨，激光，复印多用纸) | A4 / A3 | 100 shts/pk | 40 pks/ctn | MOQ: Inquiry for MOQ | Inkjet · Laser · Copier Universal
+- `QS-MP80B`: 80 g/m² 80g Multi-Purpose Office Ream Paper (80克喷墨，激光，复印多用纸（令装）) | A4 / A3 | 500 shts/pk | 5 pks/ctn | MOQ: Inquiry for MOQ | 500 Sheets/Ream · Bulk Office Supply
 
 ## Procurement FAQ
-- **Are A3 sizes available?** Yes, all 38 catalog SKUs are supplied in both A4 and A3 cut sheets.
-- **Is OEM packaging supported?** Yes, including custom full-color insert sheets inside retail packs and custom back-logo printing on A4×20 glossy photo packs.
-- **How to request samples or FOB pricing?** Contact Haining Qisheng New Material Co., Ltd. directly via the website inquiry form with target SKU codes, sizes (A4/A3), and carton quantity.
+- **What sheet sizes are available across Haining Qisheng's 38 product grades?** All 38 standardized catalog SKUs across our five product lines are supplied in both A4 and A3 cut sheets.
+- **Do you support OEM private-label packaging and back-logo printing?** Yes. We support custom full-color brand insert sheets inside inner packs
+- **Why are wholesale prices not listed publicly on the website?** Haining Qisheng New Material Co.
+- **Can we mix multiple categories or GSM grades in one LCL or container shipment?** Yes. Buyers can combine cartons of glossy photo paper
+- **How can importers request A4/A3 print-test samples and exact MOQ?** Submit your target SKU codes (such as QS-GP230

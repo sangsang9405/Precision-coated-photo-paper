@@ -1,0 +1,17 @@
+{
+  "name": "haining-qisheng-website",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Haining Qisheng New Material Co., Ltd. — B2B Wholesale Cut-Sheet Photo Paper & Coated Media Website (Feishu Bitable + Cloudflare Pages)",
+  "scripts": {
+    "sync:feishu": "node scripts/sync-feishu.mjs",
+    "sync:csv": "node scripts/sync-feishu.mjs --from-csv",
+    "build": "node scripts/sync-feishu.mjs --auto && node scripts/build.mjs",
+    "build:only": "node scripts/build.mjs",
+    "dev": "node scripts/server.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

@@ -23,5 +23,4 @@ Allow: /
 User-agent: Claude-SearchBot
 Allow: /
 
-# Update domain once final .com domain is bound
 # Sitemap: https://YOUR-DOMAIN.com/sitemap.xml
