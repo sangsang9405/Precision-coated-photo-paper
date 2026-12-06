@@ -1,0 +1,39 @@
+型号编码,所属品类(中文),所属品类(英文),产品名称(中文),Product Name (EN),克重(GSM),规格尺寸,张/包(Sheets/Pack),包/箱(Packs/Carton),单双面,OEM定制支持,上架状态
+QS-MI110,彩喷/亮彩,Matte & Light Glossy Inkjet,110克彩色喷墨打印纸,110g Matte Coated Inkjet Paper (Single-Sided),110,"A4 / A3",100,20,Single-Sided,支持定制彩页,已上架
+QS-MI130,彩喷/亮彩,Matte & Light Glossy Inkjet,130克彩色喷墨打印纸,130g Matte Coated Inkjet Paper (Single-Sided),130,"A4 / A3",100,20,Single-Sided,支持定制彩页,已上架
+QS-LG115,彩喷/亮彩,Matte & Light Glossy Inkjet,115克亮面彩喷打印纸,115g Light Glossy Inkjet Paper (Single-Sided),115,"A4 / A3",100,20,Single-Sided,支持定制彩页,已上架
+QS-LG135,彩喷/亮彩,Matte & Light Glossy Inkjet,135克亮面彩喷打印纸,135g Light Glossy Inkjet Paper (Single-Sided),135,"A4 / A3",100,20,Single-Sided,支持定制彩页,已上架
+QS-DMI120,彩喷/亮彩,Matte & Light Glossy Inkjet,120克双面彩喷打印纸,120g Double-Sided Matte Inkjet Paper,120,"A4 / A3",100 / 50,20 / 40,Double-Sided,支持定制彩页,已上架
+QS-DMI140,彩喷/亮彩,Matte & Light Glossy Inkjet,140克双面彩喷打印纸,140g Double-Sided Matte Inkjet Paper,140,"A4 / A3",100 / 50,20 / 40,Double-Sided,支持定制彩页,已上架
+QS-GP160,高光相纸,Glossy Inkjet Photo Paper,160克高光相纸,160g Glossy Inkjet Photo Paper (Single-Sided),160,"A4 / A3",20 / 50 / 100,60 / 30 / 20,Single-Sided,支持彩页及A4×20背字定制,已上架
+QS-GP180,高光相纸,Glossy Inkjet Photo Paper,180克高光相纸,180g Glossy Inkjet Photo Paper (Single-Sided),180,"A4 / A3",20 / 50,60 / 30,Single-Sided,支持彩页及A4×20背字定制,已上架
+QS-GP200,高光相纸,Glossy Inkjet Photo Paper,200克高光相纸,200g Glossy Inkjet Photo Paper (Single-Sided),200,"A4 / A3",20 / 50,60 / 30,Single-Sided,支持彩页及A4×20背字定制,已上架
+QS-GP230,高光相纸,Glossy Inkjet Photo Paper,230克高光相纸,230g Glossy Inkjet Photo Paper (Single-Sided),230,"A4 / A3",20,60,Single-Sided,支持彩页及A4×20背字定制,已上架
+QS-GP250,高光相纸,Glossy Inkjet Photo Paper,250克高光相纸,250g Heavyweight Glossy Photo Paper (Single-Sided),250,"A4 / A3",20,50,Single-Sided,支持彩页及A4×20背字定制,已上架
+QS-GP300,高光相纸,Glossy Inkjet Photo Paper,300克高光相纸,300g Extra-Heavy Glossy Photo Paper (Single-Sided),300,"A4 / A3",20,50,Single-Sided,支持彩页及A4×20背字定制,已上架
+QS-DGP120,高光相纸,Glossy Inkjet Photo Paper,120克双面高光相纸,120g Double-Sided Glossy Photo Paper,120,"A4 / A3",50 / 100,40 / 20,Double-Sided,支持定制彩页,已上架
+QS-DGP140,高光相纸,Glossy Inkjet Photo Paper,140克双面高光相纸,140g Double-Sided Glossy Photo Paper,140,"A4 / A3",50 / 100,40 / 20,Double-Sided,支持定制彩页,已上架
+QS-DGP160,高光相纸,Glossy Inkjet Photo Paper,160克双面高光相纸,160g Double-Sided Glossy Photo Paper,160,"A4 / A3",50 / 100,30 / 15,Double-Sided,支持定制彩页,已上架
+QS-DGP200,高光相纸,Glossy Inkjet Photo Paper,200克双面高光相纸,200g Double-Sided Glossy Photo Paper,200,"A4 / A3",50,20,Double-Sided,支持定制彩页,已上架
+QS-DGP230,高光相纸,Glossy Inkjet Photo Paper,230克双面高光相纸,230g Double-Sided Glossy Photo Paper,230,"A4 / A3",50,20,Double-Sided,支持定制彩页,已上架
+QS-DGP250,高光相纸,Glossy Inkjet Photo Paper,250克双面高光相纸,250g Double-Sided Glossy Photo Paper,250,"A4 / A3",50,20,Double-Sided,支持定制彩页,已上架
+QS-DGP270,高光相纸,Glossy Inkjet Photo Paper,270克双面高光相纸,270g Double-Sided Glossy Photo Paper (Photobook),270,"A4 / A3",50,20,Double-Sided,支持定制彩页,已上架
+QS-DGP300,高光相纸,Glossy Inkjet Photo Paper,300克双面高光相纸,300g Double-Sided Glossy Photo Paper (Photobook),300,"A4 / A3",50,20,Double-Sided,支持定制彩页,已上架
+QS-MC200,彩喷卡纸,Heavyweight Matte Inkjet Cardstock,200克彩喷卡纸,200g Matte Inkjet Cardstock,200,"A4 / A3",50,30,Matte Card,支持定制彩页,已上架
+QS-MC230,彩喷卡纸,Heavyweight Matte Inkjet Cardstock,230克彩喷卡纸,230g Matte Inkjet Cardstock,230,"A4 / A3",50,20,Matte Card,支持定制彩页,已上架
+QS-MC250,彩喷卡纸,Heavyweight Matte Inkjet Cardstock,250克彩喷卡纸,250g Heavy Matte Inkjet Cardstock,250,"A4 / A3",50,20,Matte Card,支持定制彩页,已上架
+QS-MC270,彩喷卡纸,Heavyweight Matte Inkjet Cardstock,270克彩喷卡纸,270g Heavy Matte Inkjet Cardstock,270,"A4 / A3",50,20,Matte Card,支持定制彩页,已上架
+QS-MC300,彩喷卡纸,Heavyweight Matte Inkjet Cardstock,300克彩喷卡纸,300g Extra-Heavy Matte Inkjet Cardstock,300,"A4 / A3",50,20,Matte Card,支持定制彩页,已上架
+QS-MA120,哑光铜板纸,Double-Sided Matte Coated Art Paper (C2S),120克双面哑光铜板,120g C2S Matte Coated Art Paper (Couche),120,"A4 / A3",50 / 100,40 / 20,Double-Sided (C2S),支持定制彩页,已上架
+QS-MA140,哑光铜板纸,Double-Sided Matte Coated Art Paper (C2S),140克双面哑光铜板,140g C2S Matte Coated Art Paper (Couche),140,"A4 / A3",50 / 100,40 / 20,Double-Sided (C2S),支持定制彩页,已上架
+QS-MA160,哑光铜板纸,Double-Sided Matte Coated Art Paper (C2S),160克双面哑光铜板,160g C2S Matte Coated Art Paper (Couche),160,"A4 / A3",50 / 100,30 / 15,Double-Sided (C2S),支持定制彩页,已上架
+QS-MA180,哑光铜板纸,Double-Sided Matte Coated Art Paper (C2S),180克双面哑光铜板,180g C2S Matte Coated Art Paper (Couche),180,"A4 / A3",50 / 100,24 / 12,Double-Sided (C2S),支持定制彩页,已上架
+QS-MA200,哑光铜板纸,Double-Sided Matte Coated Art Paper (C2S),200克双面哑光铜板,200g C2S Matte Coated Art Card,200,"A4 / A3",50,20,Double-Sided (C2S),支持定制彩页,已上架
+QS-MA230,哑光铜板纸,Double-Sided Matte Coated Art Paper (C2S),230克双面哑光铜板,230g C2S Matte Coated Art Card,230,"A4 / A3",50,20,Double-Sided (C2S),支持定制彩页,已上架
+QS-MA260,哑光铜板纸,Double-Sided Matte Coated Art Paper (C2S),260克双面哑光铜板,260g C2S Matte Coated Art Card,260,"A4 / A3",50,20,Double-Sided (C2S),支持定制彩页,已上架
+QS-MA300,哑光铜板纸,Double-Sided Matte Coated Art Paper (C2S),300克双面哑光铜板,300g C2S Heavy Matte Art Board,300,"A4 / A3",50,20,Double-Sided (C2S),支持定制彩页,已上架
+QS-SA130,背胶及其它,Self-Adhesive & Specialty Media,130克背胶彩喷纸,130g Self-Adhesive Matte Inkjet Sticker Paper,130,"A4 / A3",50,20,Self-Adhesive,支持定制彩页,已上架
+QS-SA135,背胶及其它,Self-Adhesive & Specialty Media,135克背胶彩相纸,135g Self-Adhesive Glossy Photo Sticker Paper,135,"A4 / A3",50,20,Self-Adhesive,支持定制彩页,已上架
+QS-PR250,背胶及其它,Self-Adhesive & Specialty Media,250克喷墨打印珠光纸（金，银）,250g Metallic Pearl Inkjet Photo Paper (Gold / Silver),250,"A4 / A3",50,20,Specialty Pearl,支持定制彩页,已上架
+QS-MP80A,背胶及其它,Self-Adhesive & Specialty Media,80克喷墨，激光，复印多用纸（100张装）,80g Multi-Purpose Inkjet / Laser / Copy Paper (100 Sheets),80,"A4 / A3",100,40,Multi-Purpose,支持定制彩页,已上架
+QS-MP80B,背胶及其它,Self-Adhesive & Specialty Media,80克喷墨，激光，复印多用纸（500张令装）,80g Multi-Purpose Inkjet / Laser / Copy Paper (500 Sheets/Ream),80,"A4 / A3",500,5,Multi-Purpose,支持定制彩页,已上架
