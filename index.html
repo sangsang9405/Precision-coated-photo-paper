@@ -384,10 +384,25 @@
     /* Modal */
     .modal-bg {
       display: none; position: fixed; inset: 0; z-index: 200;
-      background: rgba(17, 24, 32, 0.55); align-items: center; justify-content: center; padding: 20px;
+      background: rgba(17, 24, 32, 0.55); align-items: center; justify-content: center;
+      padding: 20px; overflow-y: auto; -webkit-overflow-scrolling: touch;
     }
     .modal-bg.open { display: flex; }
-    .modal-card { background: var(--white); border: 1px solid var(--line-dark); width: 100%; max-width: 480px; padding: 28px; }
+    .modal-card {
+      background: var(--white); border: 1px solid var(--line-dark);
+      width: 100%; max-width: 480px; max-height: 90dvh; overflow-y: auto;
+      -webkit-overflow-scrolling: touch; padding: 26px; box-sizing: border-box;
+    }
+    .modal-head {
+      display: flex; justify-content: space-between; align-items: flex-start; gap: 12px;
+      padding-bottom: 14px; border-bottom: 1px solid var(--line); margin-bottom: 16px;
+    }
+    .modal-close {
+      border: 1px solid var(--line-dark); background: var(--white); color: var(--graphite);
+      width: 34px; height: 34px; display: inline-flex; align-items: center; justify-content: center;
+      font-size: 14px; cursor: pointer; flex-shrink: 0; border-radius: 2px;
+    }
+    .modal-close:hover { background: var(--silver-bg); }
 
     @media (max-width: 1120px) {
       .nav-links { gap: 18px; }
@@ -409,7 +424,16 @@
       .hero { padding: 24px 0 40px; }
       .hero-top { gap: 16px; margin-bottom: 18px; }
       .hero-sub { font-size: 12px; }
-      .hero-top, .swiss-layout, .cat-grid, .eng-box, .two-up, .contact-grid, .form-2, .fcl-item { grid-template-columns: 1fr; gap: 22px; }
+      .hero-top, .swiss-layout, .cat-grid, .eng-box, .two-up, .contact-grid, .fcl-item { grid-template-columns: 1fr; gap: 22px; }
+      .form-2 { grid-template-columns: 1fr; gap: 0; }
+      .field input, .field select, .field textarea { font-size: 16px; padding: 10px 12px; }
+      .modal-bg { align-items: flex-end; padding: 0; }
+      .modal-card {
+        max-width: 100%; max-height: 86dvh; border-left: none; border-right: none; border-bottom: none;
+        padding: 18px 16px calc(20px + env(safe-area-inset-bottom, 0px));
+      }
+      .modal-card .field { margin-bottom: 11px; }
+      .modal-card textarea { min-height: 76px; max-height: 120px; }
       .spec-ledger { grid-template-columns: repeat(2, 1fr); column-gap: 16px; margin-top: 24px; }
       .ledger-cell { border-right: none; padding: 14px 0 !important; border-bottom: 1px solid var(--line); }
       .ledger-v { font-size: 13px; }
@@ -793,23 +817,23 @@
 
   <!-- Modal -->
   <div id="modal" class="modal-bg" onclick="if(event.target===this) closeModal()">
-    <div class="modal-card">
-      <div style="display:flex;justify-content:space-between;align-items:center;padding-bottom:14px;border-bottom:1px solid var(--line);margin-bottom:18px;">
-        <div>
-          <strong style="font-size:15px;" data-i18n="md_t">Haining Qisheng — Wholesale Quote</strong>
-          <div id="modalCtx" class="mono" style="font-size:11.5px;color:var(--blue);margin-top:3px;"></div>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="modal-head">
+        <div style="min-width:0;">
+          <strong id="modalTitle" style="font-size:15px;display:block;line-height:1.3;" data-i18n="md_t">Haining Qisheng — Wholesale Quote</strong>
+          <div id="modalCtx" class="mono" style="font-size:11.5px;color:var(--blue);margin-top:4px;word-break:break-word;"></div>
         </div>
-        <button onclick="closeModal()" style="border:1px solid var(--line-dark);background:#fff;padding:4px 9px;cursor:pointer;">✕</button>
+        <button class="modal-close" aria-label="Close" onclick="closeModal()">✕</button>
       </div>
       <div class="form-2">
-        <div class="field"><label>Name *</label><input placeholder="Your name" /></div>
-        <div class="field"><label>Company *</label><input placeholder="Company name" /></div>
+        <div class="field"><label data-i18n="fm_n">Name *</label><input placeholder="Your name" /></div>
+        <div class="field"><label data-i18n="fm_c">Company *</label><input placeholder="Company name" /></div>
       </div>
       <div class="form-2">
-        <div class="field"><label>Email *</label><input placeholder="name@company.com" /></div>
-        <div class="field"><label>Country *</label><input placeholder="Country / Port" /></div>
+        <div class="field"><label data-i18n="fm_e">Business Email *</label><input type="email" placeholder="name@company.com" /></div>
+        <div class="field"><label data-i18n="fm_p">Country / Port *</label><input placeholder="Country / Port" /></div>
       </div>
-      <div class="field"><label>Specs, Size (A4/A3) &amp; Cartons *</label><textarea id="modalMsg" rows="3"></textarea></div>
+      <div class="field"><label data-i18n="fm_m">Target SKUs / Size (A4/A3) / Sample Request *</label><textarea id="modalMsg" rows="3"></textarea></div>
       <button class="btn btn-blue" style="width:100%;" onclick="alert('正式上线后将写入飞书多维表格 + 飞书群实时提醒 + 外贸企业邮箱！'); closeModal();" data-i18n="md_b">Send Inquiry</button>
     </div>
   </div>
@@ -1053,8 +1077,13 @@
         ? `向海宁骐盛新材料咨询 ${ctx} 的 FOB 批发报价、MOQ 与寄样政策：`
         : `Requesting wholesale FOB/CIF quote & sample terms from Haining Qisheng New Material for ${ctx}: `;
       document.getElementById('modal').classList.add('open');
+      document.body.style.overflow = 'hidden';
     }
-    function closeModal() { document.getElementById('modal').classList.remove('open'); }
+    function closeModal() {
+      document.getElementById('modal').classList.remove('open');
+      document.body.style.overflow = '';
+    }
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') { closeModal(); closeMobileMenu(); } });
 
     renderSpecs('glossy');
   </script>
