@@ -1,0 +1,27 @@
+# Robots.txt — Haining Qisheng New Material Co., Ltd.
+# Explicitly allows major search engines and AI search/answer crawlers (GEO)
+
+User-agent: *
+Allow: /
+Disallow: /api/
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+# Update domain once final .com domain is bound
+# Sitemap: https://YOUR-DOMAIN.com/sitemap.xml
