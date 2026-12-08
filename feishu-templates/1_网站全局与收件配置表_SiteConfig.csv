@@ -6,8 +6,8 @@ whatsapp_display,contact,页面展示WhatsApp/电话,[To be updated: WhatsApp / 
 ga4_id,analytics,Google Analytics 4 ID,,,正式投流时填入 G-XXXXXXXXXX
 gads_id,analytics,Google Ads 转化 ID,,,正式投流时填入 AW-XXXXXXXXXX
 brand_main,header,顶部品牌主名,QISHENG NEW MATERIAL,海宁骐盛新材料有限公司,顶部导航栏左侧主标题
-brand_sub,header,顶部品牌副名,Haining Qisheng New Material Co., Ltd.,Haining Qisheng New Material Co., Ltd.,电脑端顶部导航栏副标题
-hero_tag,hero,首屏眉题标签,HAINING QISHENG NEW MATERIAL · ZHEJIANG, CHINA,海宁骐盛新材料有限公司 · 浙江海宁,首屏顶部小蓝字
+brand_sub,header,顶部品牌副名,"Haining Qisheng New Material Co., Ltd.","Haining Qisheng New Material Co., Ltd.",电脑端顶部导航栏副标题
+hero_tag,hero,首屏眉题标签,"HAINING QISHENG NEW MATERIAL · ZHEJIANG, CHINA",海宁骐盛新材料有限公司 · 浙江海宁,首屏顶部小蓝字
 hero_title,hero,首屏主标题,Precision Coated Printing Media.,专业平张涂布打印用纸,保持克制简短（英文3-5词/中文8-12字）
 hero_sub,hero,首屏副标参数,A4 & A3 Cut-Sheet Manufacturing · 38 Standard Grades · 80–300 g/m²,A4 / A3 全系 38 款源头制造 · 80–300 g/m² · 支持 OEM 彩页与背字,主标题下方一行精简参数
 hero_btn1,hero,首屏主按钮,Request Samples,申请测试样张,打开快速索样/报价弹窗
@@ -19,50 +19,50 @@ ledger2_v,hero,首屏参数2数值,80 g/m² – 300 g/m²,80 g/m² – 300 g/m²
 ledger3_k,hero,首屏参数3标题,OEM CUSTOMIZATION,OEM 定制能力,首屏大图下方第3栏
 ledger3_v,hero,首屏参数3数值,Color Insert · A4×20 Back-Logo,支持定制彩页 · A4×20 背字定制,
 ledger4_k,hero,首屏参数4标题,FACTORY & PORTS,工厂位置与港口,首屏大图下方第4栏
-ledger4_v,hero,首屏参数4数值,Haining, Zhejiang · Shanghai / Ningbo,浙江海宁 · 紧邻上海港 / 宁波港,
+ledger4_v,hero,首屏参数4数值,"Haining, Zhejiang · Shanghai / Ningbo",浙江海宁 · 紧邻上海港 / 宁波港,
 portfolio_h,portfolio,产品线板块标题,Five Core Sheet Lines,五大核心平张产品线,01/PORTFOLIO左侧标题
-portfolio_d,portfolio,产品线板块简介,38 active wholesale A4 & A3 cut-sheet grades engineered for global paper wholesalers, stationery distributors, and commercial print shops.,涵盖海宁骐盛全系 38 款 A4/A3 平张涂布打印纸与出口箱规（全站隐藏单价，仅做外贸批发询盘报价）。,01/PORTFOLIO左侧说明
+portfolio_d,portfolio,产品线板块简介,"38 active wholesale A4 & A3 cut-sheet grades engineered for global paper wholesalers, stationery distributors, and commercial print shops.",涵盖海宁骐盛全系 38 款 A4/A3 平张涂布打印纸与出口箱规（全站隐藏单价，仅做外贸批发询盘报价）。,01/PORTFOLIO左侧说明
 oem_card_t,portfolio,第6张OEM卡片标题,OEM Packing & Carton Wholesale,OEM 贴牌与整箱批发,产品网格第6张卡片
-oem_card_s,portfolio,第6张OEM卡片副标,Color insert sheets, A4×20 back-logo printing & export cartons,支持定制彩页插卡、A4×20 背字印制与出口加强外箱,
+oem_card_s,portfolio,第6张OEM卡片副标,"Color insert sheets, A4×20 back-logo printing & export cartons",支持定制彩页插卡、A4×20 背字印制与出口加强外箱,
 catalog_h,catalog,规格表板块标题,All 38 Standard Grades,全系 38 款真实规格表,02/CATALOG标题
-catalog_d,catalog,规格表板块简介,Exact sheets per pack, packs per export carton, and MOQ guidance for every active SKU. Wholesale FOB / CIF quotations only (no public retail prices).,逐款精确展示克重、A4/A3 规格、每包张数、每箱包数与起订量说明（价格已隐藏，点击询价获取 FOB/CIF 工厂报价）。,
+catalog_d,catalog,规格表板块简介,"Exact sheets per pack, packs per export carton, and MOQ guidance for every active SKU. Wholesale FOB / CIF quotations only (no public retail prices).",逐款精确展示克重、A4/A3 规格、每包张数、每箱包数与起订量说明（价格已隐藏，点击询价获取 FOB/CIF 工厂报价）。,
 catalog_note,catalog,规格表底部注释,Notes: All 38 grades are available in A4 and A3 sizes. OEM custom color insert sheets and A4×20 back-logo printing are available upon request.,说明：以上全部 38 款产品均提供 A4 与 A3 规格；支持 OEM 定制彩页插卡，A4×20 高光相纸支持背面印字（背字）。,
 oem_h,oem,OEM板块标题,Export Packing & OEM Options,标准箱规与 OEM 定制能力,03/OEM标题
 oem_d,oem,OEM板块简介,Flexible neutral cartons or turnkey private-label packaging engineered for wholesale distributors and retail channels.,支持中性外箱出货或一站式品牌贴牌定制，满足海外批发商与零售渠道需求。,
 oem_1_t,oem,OEM亮点1标题,Unified A4 & A3 Sheet Sizing,全系统一 A4 / A3 平张规格,
 oem_1_d,oem,OEM亮点1说明,Every SKU across all 5 categories is supplied in standard A4 and A3 cut sheets.,五大品类 38 款产品全部支持 A4 与 A3 标准平张裁切。,
 oem_2_t,oem,OEM亮点2标题,Standardized Pack & Carton Counts,清晰的包规与装箱数标准,
-oem_2_d,oem,OEM亮点2说明,20, 50, 100, or 500 sheets per pack; 5 to 60 packs per export carton for easy inventory planning.,每包 20/50/100/500 张，每箱 5–60 包，方便进口商精准核算箱数与体积。,
+oem_2_d,oem,OEM亮点2说明,"20, 50, 100, or 500 sheets per pack; 5 to 60 packs per export carton for easy inventory planning.",每包 20/50/100/500 张，每箱 5–60 包，方便进口商精准核算箱数与体积。,
 oem_3_t,oem,OEM亮点3标题,Custom Color Insert Sheet (OEM),OEM 定制彩页插卡,
 oem_3_d,oem,OEM亮点3说明,Add your branded full-color cover insert inside transparent or foil sheet pouches.,支持在透明袋或铝箔防潮袋内加入客户专属全彩品牌封页。,
 oem_4_t,oem,OEM亮点4标题,Custom Back-Logo Printing (A4×20),A4×20 高光相纸背字定制,
 oem_4_d,oem,OEM亮点4说明,Private-label back watermark printing supported on A4 20-sheet glossy photo packs.,支持在 A4 20 张装高光相纸背面印制客户品牌水印（背字）。,
 oem_5_t,oem,OEM亮点5标题,Multi-SKU Mixed Container Supply,多品类混箱拼柜供货,
-oem_5_d,oem,OEM亮点5说明,Combine glossy, matte, cardstock, C2S art, sticker & pearl cartons in one LCL or FCL shipment.,高光相纸、彩喷、卡纸、哑光铜版、背胶与珠光纸可自由混装拼箱或整柜出运。,
+oem_5_d,oem,OEM亮点5说明,"Combine glossy, matte, cardstock, C2S art, sticker & pearl cartons in one LCL or FCL shipment.",高光相纸、彩喷、卡纸、哑光铜版、背胶与珠光纸可自由混装拼箱或整柜出运。,
 factory_h,factory,工厂板块标题,Haining Direct Manufacturing,浙江海宁源头直供,04/FACTORY标题
-factory_d,factory,工厂板块简介,Located in Haining, Zhejiang Province—close to both Shanghai and Ningbo seaports for fast, reliable global container dispatch.,工厂位于浙江省海宁市，紧邻上海港与宁波港，内陆拖车短、海运出货便捷。,
+factory_d,factory,工厂板块简介,"Located in Haining, Zhejiang Province—close to both Shanghai and Ningbo seaports for fast, reliable global container dispatch.",工厂位于浙江省海宁市，紧邻上海港与宁波港，内陆拖车短、海运出货便捷。,
 fac_g1_t,factory,工厂图1标题,01 · Precision Coating Line,01 · 精密涂布产线,
-fac_g1_d,factory,工厂图1说明,Controlled basis weight, uniform high-gloss / matte coating, and stable batch print density.,严控克重稳定性、高光/哑光涂布均匀度与批次打印显色一致性。,
+fac_g1_d,factory,工厂图1说明,"Controlled basis weight, uniform high-gloss / matte coating, and stable batch print density.",严控克重稳定性、高光/哑光涂布均匀度与批次打印显色一致性。,
 fac_g2_t,factory,工厂图2标题,02 · A4 / A3 Automated Sheeting,02 · A4 / A3 自动精密裁切,
-fac_g2_d,factory,工厂图2说明,Clean burr-free cut edges, accurate sheet counts (20 / 50 / 100 / 500), and neat automated stacking.,平张切边洁净无毛刺，20/50/100/500 张精准点数与自动齐纸叠放。,
+fac_g2_d,factory,工厂图2说明,"Clean burr-free cut edges, accurate sheet counts (20 / 50 / 100 / 500), and neat automated stacking.",平张切边洁净无毛刺，20/50/100/500 张精准点数与自动齐纸叠放。,
 fac_g3_t,factory,工厂图3标题,03 · Lab QC & Print Testing,03 · 实验室品控与实印测试,
-fac_g3_d,factory,工厂图3说明,Batch verification for sheet thickness, gloss/matte whiteness, and inkjet color calibration.,逐批检测纸张厚度、光泽度/白度指标，并开展喷墨色卡实印校准。,
+fac_g3_d,factory,工厂图3说明,"Batch verification for sheet thickness, gloss/matte whiteness, and inkjet color calibration.",逐批检测纸张厚度、光泽度/白度指标，并开展喷墨色卡实印校准。,
 fac_g4_t,factory,工厂图4标题,04 · Export Cartons & Port Dispatch,04 · 出口外箱与港口出运,
-fac_g4_d,factory,工厂图4说明,Moisture-protected inner packs, reinforced master cartons, and fast dispatch to Shanghai & Ningbo ports.,内袋防潮保护配加强出口外箱打托缠膜，就近上海港/宁波港发运。,
+fac_g4_d,factory,工厂图4说明,"Moisture-protected inner packs, reinforced master cartons, and fast dispatch to Shanghai & Ningbo ports.",内袋防潮保护配加强出口外箱打托缠膜，就近上海港/宁波港发运。,
 fact_1_k,factory,工厂事实1项,Company Full Name,公司全称,
-fact_1_v,factory,工厂事实1值,Haining Qisheng New Material Co., Ltd. (海宁骐盛新材料有限公司),海宁骐盛新材料有限公司（Haining Qisheng New Material Co., Ltd.）,
+fact_1_v,factory,工厂事实1值,"Haining Qisheng New Material Co., Ltd. (海宁骐盛新材料有限公司)","海宁骐盛新材料有限公司（Haining Qisheng New Material Co., Ltd.）",
 fact_2_k,factory,工厂事实2项,Active Cut-Sheet Lineup,在产平张目录,
 fact_2_v,factory,工厂事实2值,38 Standard SKUs (80–300 g/m² · A4 & A3),38 款标准批发型号（80–300 g/m² · A4 / A3）,
 fact_3_k,factory,工厂事实3项,OEM Options,OEM 定制项,
 fact_3_v,factory,工厂事实3值,Custom Color Insert Sheet · A4×20 Back-Logo Printing · Custom Shipping Marks,定制彩页插卡 · A4×20 背字印制 · 客户外箱唛头定制,
-fact_4_k,factory,工厂事实4项,MOQ, FCL Load & Lead Time,起订量、装柜与交期,
-fact_4_v,factory,工厂事实4值,Confirm exact MOQ, 20GP / 40HQ carton loading & lead time with our export team,具体 MOQ、20GP / 40HQ 装箱量与交期欢迎直接联系外贸团队确认,
+fact_4_k,factory,工厂事实4项,"MOQ, FCL Load & Lead Time",起订量、装柜与交期,
+fact_4_v,factory,工厂事实4值,"Confirm exact MOQ, 20GP / 40HQ carton loading & lead time with our export team",具体 MOQ、20GP / 40HQ 装箱量与交期欢迎直接联系外贸团队确认,
 faq_h,faq,答疑板块标题,Procurement FAQ,外贸采购常见问题,05/FAQ标题
-faq_d,faq,答疑板块简介,Direct answers on A4/A3 sizing, OEM color insert and back-logo options, mixed-SKU loading, and wholesale sample requests.,针对海外批发商最关心的 A4/A3 规格、OEM 彩页与背字定制、混箱拼柜及寄样流程给出清晰解答。,
+faq_d,faq,答疑板块简介,"Direct answers on A4/A3 sizing, OEM color insert and back-logo options, mixed-SKU loading, and wholesale sample requests.",针对海外批发商最关心的 A4/A3 规格、OEM 彩页与背字定制、混箱拼柜及寄样流程给出清晰解答。,
 contact_h,contact,询盘板块标题,Samples & Quotation,免费索样与报价,06/INQUIRY标题
-contact_d,contact,询盘板块简介,Request A4/A3 evaluation samples and direct FOB Shanghai / Ningbo wholesale pricing from Haining Qisheng New Material Co., Ltd.,欢迎海外进口商、批发商与印刷厂向海宁骐盛新材料有限公司申请 A4/A3 样张与 FOB 上海/宁波报价。,
-company_loc,contact,工厂地址,Haining, Zhejiang Province, China,中国浙江省海宁市,
+contact_d,contact,询盘板块简介,"Request A4/A3 evaluation samples and direct FOB Shanghai / Ningbo wholesale pricing from Haining Qisheng New Material Co., Ltd.",欢迎海外进口商、批发商与印刷厂向海宁骐盛新材料有限公司申请 A4/A3 样张与 FOB 上海/宁波报价。,
+company_loc,contact,工厂地址,"Haining, Zhejiang Province, China",中国浙江省海宁市,
 company_ports,contact,出口港口,Shanghai / Ningbo (FOB / CIF),上海港 / 宁波港 (FOB / CIF),
-contact_note,contact,询盘定位说明,Direct B2B wholesale, OEM packaging, and container inquiries only. No personal retail orders.,仅承接外贸批发、OEM 贴牌与整柜订单，不处理个人零散采购。,
+contact_note,contact,询盘定位说明,"Direct B2B wholesale, OEM packaging, and container inquiries only. No personal retail orders.",仅承接外贸批发、OEM 贴牌与整柜订单，不处理个人零散采购。,
 og_title,seo,WhatsApp分享卡片标题,Haining Qisheng — A4 & A3 Photo Paper & Coated Media,海宁骐盛新材料 — A4/A3 相纸与涂布打印纸源头工厂,转发到WhatsApp时的卡片主标题
-og_desc,seo,WhatsApp分享卡片摘要,38 wholesale A4/A3 cut-sheet grades (80–300g): glossy photo paper, matte cardstock, C2S matte art paper, stickers & pearl sheets. OEM color insert & back-logo.,海宁骐盛直供 38 款 A4/A3 平张相纸、彩喷卡纸、双面哑光铜版、背胶及珠光纸，支持 OEM 彩页与背字。,转发到WhatsApp时的卡片描述
+og_desc,seo,WhatsApp分享卡片摘要,"38 wholesale A4/A3 cut-sheet grades (80–300g): glossy photo paper, matte cardstock, C2S matte art paper, stickers & pearl sheets. OEM color insert & back-logo.",海宁骐盛直供 38 款 A4/A3 平张相纸、彩喷卡纸、双面哑光铜版、背胶及珠光纸，支持 OEM 彩页与背字。,转发到WhatsApp时的卡片描述

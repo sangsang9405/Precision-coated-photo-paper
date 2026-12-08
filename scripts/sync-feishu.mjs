@@ -79,7 +79,12 @@ function parseCSV(text) {
   }
   if (rows.length < 2) return [];
   const headers = rows[0].map((h) => h.trim());
-  return rows.slice(1).map((cols) => {
+  return rows.slice(1).map((cols, rowIdx) => {
+    if (cols.length !== headers.length) {
+      throw new Error(
+        `CSV column mismatch at row ${rowIdx + 2}: expected ${headers.length} columns (${headers.join(', ')}), got ${cols.length}. Ensure fields with commas are wrapped in double quotes.`
+      );
+    }
     const obj = {};
     headers.forEach((h, idx) => {
       obj[h] = (cols[idx] ?? '').trim();

@@ -1,6 +1,6 @@
 {
   "meta": {
-    "synced_at": "2026-12-06T10:05:04.437Z",
+    "synced_at": "2026-12-08T07:45:45.631Z",
     "source": "feishu-templates-csv",
     "total_skus": 38,
     "total_categories": 5,
@@ -36,12 +36,12 @@
       "zh": "海宁骐盛新材料有限公司"
     },
     "brand_sub": {
-      "en": "Haining Qisheng New Material Co.",
-      "zh": "Ltd."
+      "en": "Haining Qisheng New Material Co., Ltd.",
+      "zh": "Haining Qisheng New Material Co., Ltd."
     },
     "hero_tag": {
-      "en": "HAINING QISHENG NEW MATERIAL · ZHEJIANG",
-      "zh": "CHINA"
+      "en": "HAINING QISHENG NEW MATERIAL · ZHEJIANG, CHINA",
+      "zh": "海宁骐盛新材料有限公司 · 浙江海宁"
     },
     "hero_title": {
       "en": "Precision Coated Printing Media.",
@@ -88,32 +88,32 @@
       "zh": "工厂位置与港口"
     },
     "ledger4_v": {
-      "en": "Haining",
-      "zh": "Zhejiang · Shanghai / Ningbo"
+      "en": "Haining, Zhejiang · Shanghai / Ningbo",
+      "zh": "浙江海宁 · 紧邻上海港 / 宁波港"
     },
     "portfolio_h": {
       "en": "Five Core Sheet Lines",
       "zh": "五大核心平张产品线"
     },
     "portfolio_d": {
-      "en": "38 active wholesale A4 & A3 cut-sheet grades engineered for global paper wholesalers",
-      "zh": "stationery distributors"
+      "en": "38 active wholesale A4 & A3 cut-sheet grades engineered for global paper wholesalers, stationery distributors, and commercial print shops.",
+      "zh": "涵盖海宁骐盛全系 38 款 A4/A3 平张涂布打印纸与出口箱规（全站隐藏单价，仅做外贸批发询盘报价）。"
     },
     "oem_card_t": {
       "en": "OEM Packing & Carton Wholesale",
       "zh": "OEM 贴牌与整箱批发"
     },
     "oem_card_s": {
-      "en": "Color insert sheets",
-      "zh": "A4×20 back-logo printing & export cartons"
+      "en": "Color insert sheets, A4×20 back-logo printing & export cartons",
+      "zh": "支持定制彩页插卡、A4×20 背字印制与出口加强外箱"
     },
     "catalog_h": {
       "en": "All 38 Standard Grades",
       "zh": "全系 38 款真实规格表"
     },
     "catalog_d": {
-      "en": "Exact sheets per pack",
-      "zh": "packs per export carton"
+      "en": "Exact sheets per pack, packs per export carton, and MOQ guidance for every active SKU. Wholesale FOB / CIF quotations only (no public retail prices).",
+      "zh": "逐款精确展示克重、A4/A3 规格、每包张数、每箱包数与起订量说明（价格已隐藏，点击询价获取 FOB/CIF 工厂报价）。"
     },
     "catalog_note": {
       "en": "Notes: All 38 grades are available in A4 and A3 sizes. OEM custom color insert sheets and A4×20 back-logo printing are available upon request.",
@@ -140,8 +140,8 @@
       "zh": "清晰的包规与装箱数标准"
     },
     "oem_2_d": {
-      "en": "20",
-      "zh": "50"
+      "en": "20, 50, 100, or 500 sheets per pack; 5 to 60 packs per export carton for easy inventory planning.",
+      "zh": "每包 20/50/100/500 张，每箱 5–60 包，方便进口商精准核算箱数与体积。"
     },
     "oem_3_t": {
       "en": "Custom Color Insert Sheet (OEM)",
@@ -164,56 +164,56 @@
       "zh": "多品类混箱拼柜供货"
     },
     "oem_5_d": {
-      "en": "Combine glossy",
-      "zh": "matte"
+      "en": "Combine glossy, matte, cardstock, C2S art, sticker & pearl cartons in one LCL or FCL shipment.",
+      "zh": "高光相纸、彩喷、卡纸、哑光铜版、背胶与珠光纸可自由混装拼箱或整柜出运。"
     },
     "factory_h": {
       "en": "Haining Direct Manufacturing",
       "zh": "浙江海宁源头直供"
     },
     "factory_d": {
-      "en": "Located in Haining",
-      "zh": "Zhejiang Province—close to both Shanghai and Ningbo seaports for fast"
+      "en": "Located in Haining, Zhejiang Province—close to both Shanghai and Ningbo seaports for fast, reliable global container dispatch.",
+      "zh": "工厂位于浙江省海宁市，紧邻上海港与宁波港，内陆拖车短、海运出货便捷。"
     },
     "fac_g1_t": {
       "en": "01 · Precision Coating Line",
       "zh": "01 · 精密涂布产线"
     },
     "fac_g1_d": {
-      "en": "Controlled basis weight",
-      "zh": "uniform high-gloss / matte coating"
+      "en": "Controlled basis weight, uniform high-gloss / matte coating, and stable batch print density.",
+      "zh": "严控克重稳定性、高光/哑光涂布均匀度与批次打印显色一致性。"
     },
     "fac_g2_t": {
       "en": "02 · A4 / A3 Automated Sheeting",
       "zh": "02 · A4 / A3 自动精密裁切"
     },
     "fac_g2_d": {
-      "en": "Clean burr-free cut edges",
-      "zh": "accurate sheet counts (20 / 50 / 100 / 500)"
+      "en": "Clean burr-free cut edges, accurate sheet counts (20 / 50 / 100 / 500), and neat automated stacking.",
+      "zh": "平张切边洁净无毛刺，20/50/100/500 张精准点数与自动齐纸叠放。"
     },
     "fac_g3_t": {
       "en": "03 · Lab QC & Print Testing",
       "zh": "03 · 实验室品控与实印测试"
     },
     "fac_g3_d": {
-      "en": "Batch verification for sheet thickness",
-      "zh": "gloss/matte whiteness"
+      "en": "Batch verification for sheet thickness, gloss/matte whiteness, and inkjet color calibration.",
+      "zh": "逐批检测纸张厚度、光泽度/白度指标，并开展喷墨色卡实印校准。"
     },
     "fac_g4_t": {
       "en": "04 · Export Cartons & Port Dispatch",
       "zh": "04 · 出口外箱与港口出运"
     },
     "fac_g4_d": {
-      "en": "Moisture-protected inner packs",
-      "zh": "reinforced master cartons"
+      "en": "Moisture-protected inner packs, reinforced master cartons, and fast dispatch to Shanghai & Ningbo ports.",
+      "zh": "内袋防潮保护配加强出口外箱打托缠膜，就近上海港/宁波港发运。"
     },
     "fact_1_k": {
       "en": "Company Full Name",
       "zh": "公司全称"
     },
     "fact_1_v": {
-      "en": "Haining Qisheng New Material Co.",
-      "zh": "Ltd. (海宁骐盛新材料有限公司)"
+      "en": "Haining Qisheng New Material Co., Ltd. (海宁骐盛新材料有限公司)",
+      "zh": "海宁骐盛新材料有限公司（Haining Qisheng New Material Co., Ltd.）"
     },
     "fact_2_k": {
       "en": "Active Cut-Sheet Lineup",
@@ -232,48 +232,48 @@
       "zh": "定制彩页插卡 · A4×20 背字印制 · 客户外箱唛头定制"
     },
     "fact_4_k": {
-      "en": "MOQ",
-      "zh": "FCL Load & Lead Time"
+      "en": "MOQ, FCL Load & Lead Time",
+      "zh": "起订量、装柜与交期"
     },
     "fact_4_v": {
-      "en": "Confirm exact MOQ",
-      "zh": "20GP / 40HQ carton loading & lead time with our export team"
+      "en": "Confirm exact MOQ, 20GP / 40HQ carton loading & lead time with our export team",
+      "zh": "具体 MOQ、20GP / 40HQ 装箱量与交期欢迎直接联系外贸团队确认"
     },
     "faq_h": {
       "en": "Procurement FAQ",
       "zh": "外贸采购常见问题"
     },
     "faq_d": {
-      "en": "Direct answers on A4/A3 sizing",
-      "zh": "OEM color insert and back-logo options"
+      "en": "Direct answers on A4/A3 sizing, OEM color insert and back-logo options, mixed-SKU loading, and wholesale sample requests.",
+      "zh": "针对海外批发商最关心的 A4/A3 规格、OEM 彩页与背字定制、混箱拼柜及寄样流程给出清晰解答。"
     },
     "contact_h": {
       "en": "Samples & Quotation",
       "zh": "免费索样与报价"
     },
     "contact_d": {
-      "en": "Request A4/A3 evaluation samples and direct FOB Shanghai / Ningbo wholesale pricing from Haining Qisheng New Material Co.",
-      "zh": "Ltd."
+      "en": "Request A4/A3 evaluation samples and direct FOB Shanghai / Ningbo wholesale pricing from Haining Qisheng New Material Co., Ltd.",
+      "zh": "欢迎海外进口商、批发商与印刷厂向海宁骐盛新材料有限公司申请 A4/A3 样张与 FOB 上海/宁波报价。"
     },
     "company_loc": {
-      "en": "Haining",
-      "zh": "Zhejiang Province"
+      "en": "Haining, Zhejiang Province, China",
+      "zh": "中国浙江省海宁市"
     },
     "company_ports": {
       "en": "Shanghai / Ningbo (FOB / CIF)",
       "zh": "上海港 / 宁波港 (FOB / CIF)"
     },
     "contact_note": {
-      "en": "Direct B2B wholesale",
-      "zh": "OEM packaging"
+      "en": "Direct B2B wholesale, OEM packaging, and container inquiries only. No personal retail orders.",
+      "zh": "仅承接外贸批发、OEM 贴牌与整柜订单，不处理个人零散采购。"
     },
     "og_title": {
       "en": "Haining Qisheng — A4 & A3 Photo Paper & Coated Media",
       "zh": "海宁骐盛新材料 — A4/A3 相纸与涂布打印纸源头工厂"
     },
     "og_desc": {
-      "en": "38 wholesale A4/A3 cut-sheet grades (80–300g): glossy photo paper",
-      "zh": "matte cardstock"
+      "en": "38 wholesale A4/A3 cut-sheet grades (80–300g): glossy photo paper, matte cardstock, C2S matte art paper, stickers & pearl sheets. OEM color insert & back-logo.",
+      "zh": "海宁骐盛直供 38 款 A4/A3 平张相纸、彩喷卡纸、双面哑光铜版、背胶及珠光纸，支持 OEM 彩页与背字。"
     }
   },
   "categories": [
@@ -307,8 +307,8 @@
       "summary_zh": "110/130g 彩喷 · 115/135g 亮面 · 120/140g 双面彩喷",
       "image": "/images/cat-matte.jpg",
       "seo_title": "Wholesale Matte & Light Glossy Inkjet Paper A4 & A3 (110–140g) | Haining Qisheng",
-      "seo_desc": "Wholesale A4 and A3 matte coated inkjet paper (110/130g)",
-      "seo_keywords": "light glossy inkjet paper (115/135g)",
+      "seo_desc": "Wholesale A4 and A3 matte coated inkjet paper (110/130g), light glossy inkjet paper (115/135g), and double-sided matte inkjet paper (120/140g) direct from Haining Qisheng New Material Co., Ltd.",
+      "seo_keywords": "matte coated inkjet paper wholesale, double sided matte inkjet paper A4, 110g 130g matte inkjet paper bulk, light glossy inkjet paper 115g 135g supplier",
       "sku_count": 6
     },
     {
@@ -320,12 +320,12 @@
       "tab_en": "Inkjet Cardstock",
       "tab_zh": "彩喷卡纸",
       "gsm_range": "200–300 g/m²",
-      "summary_en": "Rigid matte card for covers",
-      "summary_zh": "menus",
-      "image": "certificates & invitations",
-      "seo_title": "200–300g 高挺度哑光卡纸，适合封面、菜单与证书",
-      "seo_desc": "/images/cat-cardstock.jpg",
-      "seo_keywords": "Wholesale Heavyweight Matte Inkjet Cardstock A4 & A3 (200–300g) | Haining Qisheng",
+      "summary_en": "Rigid matte card for covers, menus, certificates & invitations",
+      "summary_zh": "200–300g 高挺度哑光卡纸，适合封面、菜单与证书",
+      "image": "/images/cat-cardstock.jpg",
+      "seo_title": "Wholesale Heavyweight Matte Inkjet Cardstock A4 & A3 (200–300g) | Haining Qisheng",
+      "seo_desc": "Factory-direct 200g, 230g, 250g, 270g, and 300g heavyweight matte inkjet cardstock in A4 & A3 cut sheets (50 sheets/pack, 20–30 packs/carton) for menus, covers, certificates, and invitations.",
+      "seo_keywords": "heavyweight matte inkjet cardstock bulk, 250g 300g matte cardstock A4 A3 supplier, printable matte card paper wholesale, Haining Qisheng",
       "sku_count": 5
     },
     {
@@ -349,17 +349,17 @@
       "sort": 5,
       "slug": "adhesive-pearl-paper",
       "tab_key": "specialty",
-      "name_en": "Self-Adhesive",
-      "name_zh": "Pearl & Multi-Purpose",
-      "tab_en": "背胶相纸、金银珠光与多用纸",
-      "tab_zh": "Adhesive & Pearl",
-      "gsm_range": "背胶及其它",
-      "summary_en": "80–250 g/m²",
-      "summary_zh": "130/135g adhesive stickers · 250g gold/silver pearl · 80g multi-use",
-      "image": "130/135g 背胶贴纸 · 250g 金银珠光纸 · 80g 多用纸",
-      "seo_title": "/images/cat-adhesive-pearl.jpg",
-      "seo_desc": "Wholesale Self-Adhesive Photo Sticker Paper & 250g Gold/Silver Pearl Paper | Haining Qisheng",
-      "seo_keywords": "Wholesale A4 & A3 130g matte sticker paper",
+      "name_en": "Self-Adhesive, Pearl & Multi-Purpose",
+      "name_zh": "背胶相纸、金银珠光与多用纸",
+      "tab_en": "Adhesive & Pearl",
+      "tab_zh": "背胶及其它",
+      "gsm_range": "80–250 g/m²",
+      "summary_en": "130/135g adhesive stickers · 250g gold/silver pearl · 80g multi-use",
+      "summary_zh": "130/135g 背胶贴纸 · 250g 金银珠光纸 · 80g 多用纸",
+      "image": "/images/cat-adhesive-pearl.jpg",
+      "seo_title": "Wholesale Self-Adhesive Photo Sticker Paper & 250g Gold/Silver Pearl Paper | Haining Qisheng",
+      "seo_desc": "Wholesale A4 & A3 130g matte sticker paper, 135g glossy photo sticker paper, 250g metallic gold/silver pearl inkjet photo paper, and 80g multi-purpose inkjet/laser/copy paper.",
+      "seo_keywords": "self adhesive photo sticker paper A4 bulk, metallic pearl inkjet photo paper 250g, gold silver pearl photo paper wholesale, 80g multi purpose inkjet laser copy paper ream",
       "sku_count": 5
     }
   ],
@@ -946,30 +946,30 @@
     {
       "sort": 2,
       "q_en": "Do you support OEM private-label packaging and back-logo printing?",
-      "a_en": "Yes. We support custom full-color brand insert sheets inside inner packs",
-      "q_zh": "custom export carton shipping marks",
-      "a_zh": "and custom back-logo printing on A4 20-sheet glossy photo paper packs."
+      "a_en": "Yes. We support custom full-color brand insert sheets inside inner packs, custom export carton shipping marks, and custom back-logo printing on A4 20-sheet glossy photo paper packs.",
+      "q_zh": "是否支持 OEM 品牌贴牌包装与背面印字（背字）？",
+      "a_zh": "支持。我们可提供内袋全彩品牌彩页插卡定制、出口外箱唛头定制，以及 A4×20 张装高光相纸背面印字（背字）服务。"
     },
     {
       "sort": 3,
       "q_en": "Why are wholesale prices not listed publicly on the website?",
-      "a_en": "Haining Qisheng New Material Co.",
-      "q_zh": "Ltd. supplies B2B wholesalers",
-      "a_zh": "importers"
+      "a_en": "Haining Qisheng New Material Co., Ltd. supplies B2B wholesalers, importers, distributors, and commercial print shops only (no personal retail). Direct FOB Shanghai or Ningbo pricing depends on target SKUs, A4/A3 mix, OEM packaging, and carton or container volume.",
+      "q_zh": "为什么网站上不直接公开每包单价？",
+      "a_zh": "海宁骐盛新材料有限公司仅面向海外批发商、进口商、分销商与商业印刷厂供货（不接个人零售）。FOB 上海/宁波批发报价需结合目标型号、A4/A3 搭配、OEM 包装要求及整箱/整柜数量核算。"
     },
     {
       "sort": 4,
       "q_en": "Can we mix multiple categories or GSM grades in one LCL or container shipment?",
-      "a_en": "Yes. Buyers can combine cartons of glossy photo paper",
-      "q_zh": "matte inkjet paper",
-      "a_zh": "200–300g cardstock"
+      "a_en": "Yes. Buyers can combine cartons of glossy photo paper, matte inkjet paper, 200–300g cardstock, C2S matte coated art paper, self-adhesive stickers, and 250g gold/silver pearl paper in a single LCL or FCL order.",
+      "q_zh": "不同品类或不同克重能否混箱拼柜一起出货？",
+      "a_zh": "可以。客户可将高光相纸、彩喷/亮彩纸、200–300g 彩喷卡纸、双面哑光铜版纸、背胶贴纸及 250g 金银珠光纸自由搭配，按 LCL 拼箱或 FCL 整柜出运。"
     },
     {
       "sort": 5,
       "q_en": "How can importers request A4/A3 print-test samples and exact MOQ?",
-      "a_en": "Submit your target SKU codes (such as QS-GP230",
-      "q_zh": "QS-DGP270",
-      "a_zh": "QS-MA200"
+      "a_en": "Submit your target SKU codes (such as QS-GP230, QS-DGP270, QS-MA200, or QS-PR250), required sheet sizes, and estimated carton volume via the inquiry form to receive evaluation samples, carton packing data, and FOB quotation.",
+      "q_zh": "海外采购商如何申请 A4/A3 打样测试与确认起订量（MOQ）？",
+      "a_zh": "在下方询盘表单填写目标型号编码（如 QS-GP230、QS-DGP270、QS-MA200、QS-PR250）、尺寸及预计采购箱数，外贸团队将安排样张与对应 FOB 报价。"
     }
   ]
 }

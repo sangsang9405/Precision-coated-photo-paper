@@ -5,12 +5,12 @@
 ## Company Overview
 - **Company Name (EN):** Haining Qisheng New Material Co., Ltd.
 - **Company Name (CN):** 海宁骐盛新材料有限公司
-- **Location:** Haining
+- **Location:** Haining, Zhejiang Province, China
 - **Nearest Export Seaports:** Shanghai / Ningbo (FOB / CIF)
 - **Pricing Policy:** Factory-direct B2B wholesale quotation only (no public retail prices)
 - **Standard Sheet Sizes:** A4 and A3 across all 38 catalog SKUs
 - **OEM Customization:** Custom Color Insert Sheet · A4×20 Back-Logo Printing · Custom Shipping Marks
-- **Last Synced From Feishu Bitable:** 2026-12-06T10:05:04.437Z
+- **Last Synced From Feishu Bitable:** 2026-12-08T07:45:45.631Z
 
 ## Active Wholesale Product Catalog (38 Standard Cut-Sheet SKUs)
 
@@ -59,7 +59,7 @@
 - `QS-MA260`: 260 g/m² 260g C2S Matte Coated Art Card (260克双面哑光铜版纸) | A4 / A3 | 50 shts/pk | 20 pks/ctn | MOQ: Inquiry for MOQ | C2S Matte Art Board · Hangtags & Covers
 - `QS-MA300`: 300 g/m² 300g C2S Heavy Matte Art Board (300克双面哑光铜版纸) | A4 / A3 | 50 shts/pk | 20 pks/ctn | MOQ: Inquiry for MOQ | C2S 300g Art Board · Business Cards & Covers
 
-### 5. Self-Adhesive (5 SKUs)
+### 5. Self-Adhesive, Pearl & Multi-Purpose (5 SKUs)
 - **Category URL:** https://YOUR-DOMAIN.com/products/adhesive-pearl-paper/
 - `QS-SA130`: 130 g/m² 130g Self-Adhesive Matte Inkjet Sticker Paper (130克背胶彩喷纸) | A4 / A3 | 50 shts/pk | 20 pks/ctn | MOQ: Inquiry for MOQ | Strong Adhesive · Matte Label & Sticker
 - `QS-SA135`: 135 g/m² 135g Self-Adhesive Glossy Photo Sticker Paper (135克背胶高光相纸) | A4 / A3 | 50 shts/pk | 20 pks/ctn | MOQ: Inquiry for MOQ | High-Gloss Adhesive · Photo Stickers
@@ -69,7 +69,7 @@
 
 ## Procurement FAQ
 - **What sheet sizes are available across Haining Qisheng's 38 product grades?** All 38 standardized catalog SKUs across our five product lines are supplied in both A4 and A3 cut sheets.
-- **Do you support OEM private-label packaging and back-logo printing?** Yes. We support custom full-color brand insert sheets inside inner packs
-- **Why are wholesale prices not listed publicly on the website?** Haining Qisheng New Material Co.
-- **Can we mix multiple categories or GSM grades in one LCL or container shipment?** Yes. Buyers can combine cartons of glossy photo paper
-- **How can importers request A4/A3 print-test samples and exact MOQ?** Submit your target SKU codes (such as QS-GP230
+- **Do you support OEM private-label packaging and back-logo printing?** Yes. We support custom full-color brand insert sheets inside inner packs, custom export carton shipping marks, and custom back-logo printing on A4 20-sheet glossy photo paper packs.
+- **Why are wholesale prices not listed publicly on the website?** Haining Qisheng New Material Co., Ltd. supplies B2B wholesalers, importers, distributors, and commercial print shops only (no personal retail). Direct FOB Shanghai or Ningbo pricing depends on target SKUs, A4/A3 mix, OEM packaging, and carton or container volume.
+- **Can we mix multiple categories or GSM grades in one LCL or container shipment?** Yes. Buyers can combine cartons of glossy photo paper, matte inkjet paper, 200–300g cardstock, C2S matte coated art paper, self-adhesive stickers, and 250g gold/silver pearl paper in a single LCL or FCL order.
+- **How can importers request A4/A3 print-test samples and exact MOQ?** Submit your target SKU codes (such as QS-GP230, QS-DGP270, QS-MA200, or QS-PR250), required sheet sizes, and estimated carton volume via the inquiry form to receive evaluation samples, carton packing data, and FOB quotation.

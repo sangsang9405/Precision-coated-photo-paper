@@ -1502,9 +1502,29 @@ function main() {
   fs.copyFileSync(path.join(DIST_DIR, 'sitemap.xml'), path.join(ROOT, 'sitemap.xml'));
   fs.copyFileSync(path.join(DIST_DIR, 'llms.txt'), path.join(ROOT, 'llms.txt'));
 
+  // Build-time asset integrity guard: verify every <img> src across all generated HTML pages exists in dist/
+  const htmlFiles = [
+    path.join(DIST_DIR, 'index.html'),
+    ...data.categories.map((c) => path.join(DIST_DIR, 'products', c.slug, 'index.html')),
+    path.join(DIST_DIR, 'privacy-policy', 'index.html')
+  ];
+  let checkedImgs = 0;
+  for (const hf of htmlFiles) {
+    const content = fs.readFileSync(hf, 'utf8');
+    for (const m of content.matchAll(/<img[^>]+src="([^"]+)"/g)) {
+      const src = m[1];
+      if (src.startsWith('http://') || src.startsWith('https://') || src.startsWith('data:')) continue;
+      const diskPath = path.join(DIST_DIR, src.replace(/^\/+/, ''));
+      if (!fs.existsSync(diskPath) || fs.statSync(diskPath).size === 0) {
+        throw new Error(`Broken image detected in ${path.relative(ROOT, hf)}: src="${src}"`);
+      }
+      checkedImgs++;
+    }
+  }
+
   const homeKb = Math.round(fs.statSync(path.join(DIST_DIR, 'index.html')).size / 1024);
   console.log(
-    `[build] Built dist/ cleanly: Homepage (${homeKb} KB) + ${data.categories.length} Category Pages + Privacy Policy + robots.txt + sitemap.xml + llms.txt`
+    `[build] Built dist/ cleanly: Homepage (${homeKb} KB) + ${data.categories.length} Category Pages + Privacy Policy + robots.txt + sitemap.xml + llms.txt (${checkedImgs} <img> tags verified)`
   );
 }
 
